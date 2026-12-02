@@ -1,16 +1,32 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/713c4fc8-8fe5-4343-965d-cb39bf3bb7a4",
   "title": "26-TA-2779 (IP) TAP ieraksts",
-  "checked": "2026-12-01T11:01:05.672105+00:00",
+  "checked": "2026-12-02T09:08:21.376301+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2779 (IP) Tiesību akta nosaukums Par Ministru kabineta lēmuma pieņemšanas termiņa pagarinājumu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 24.11.2026. 12:00 Ministru kabineta 24.11.2026. sēde Pieņemts",
-  "hash": "dcb85f2c605614683e60952cdf56436d0b12a09f9825bff768f7e531819bcfa5",
-  "history": [],
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2779 (IP) Tiesību akta nosaukums Par Ministru kabineta lēmuma pieņemšanas termiņa pagarinājumu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 24.11.2026. 12:00 Ministru kabineta 24.11.2026. sēde Pieņemts Nr.65/54.§",
+  "hash": "10891ba07e530a0257d7503b18e11748150cf2403fd623f0b44ff7ad1a327c00",
+  "history": [
+    {
+      "at": "2026-12-02T09:08:21.376301+00:00",
+      "previousHash": "dcb85f2c605614683e60952cdf56436d0b12a09f9825bff768f7e531819bcfa5",
+      "hash": "10891ba07e530a0257d7503b18e11748150cf2403fd623f0b44ff7ad1a327c00"
+    }
+  ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c41c65ea-22f0-4456-bbca-3b7d689bbd01/preview",
       "title": "MK sēdes protokollēmuma projekts"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/meetings/protocols/0036abc4-f018-4199-9280-a993b7afc0c5#meeting-protocol-preview-65",
+      "title": "Nr.65/54.§"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2779 (IP) Tiesību akta nosaukums Par Ministru kabineta lēmuma pieņemšanas termiņa pagarinājumu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 24.11.2026. 12:00 Ministru kabineta 24.11.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2779 (IP) Tiesību akta nosaukums Par Ministru kabineta lēmuma pieņemšanas termiņa pagarinājumu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 24.11.2026. 12:00 Ministru kabineta 24.11.2026. sēde Pieņemts Nr.65/54.§"
+  ]
 }
