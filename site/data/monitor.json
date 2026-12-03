@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02T08:59:26.179494+00:00",
+  "checked": "2026-12-03T11:31:07.371198+00:00",
   "errors": [],
   "scope": "TAP projektu saraksta pirmās 4 lapas (līdz 100 ierakstiem) un MK sēžu saraksts. Agrāk novērotie projekti tiek saglabāti; to pārbaudes datums var būt senāks.",
   "items": [
@@ -15,14 +15,14 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
     },
     {
       "id": "26-TA-2997 (IP)",
-      "title": "“Par TET un LMT priekšlikumiem savu daļu izpirkšanai” (8. ziņojums)",
+      "title": "Par TET un LMT priekšlikumiem savu daļu izpirkšanai (8. ziņojums)",
       "url": "https://tapportals.mk.gov.lv/legal_acts/4866ef95-9dc3-4a0b-8e70-c5cdc3ccdabe",
       "type": "Informatīvais ziņojums",
       "status": "Iesniegts",
@@ -32,10 +32,16 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Iesniegts",
+          "newStatus": "Iesniegts"
+        }
+      ]
     },
     {
       "id": "26-TA-2992",
@@ -49,7 +55,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": [
@@ -72,7 +78,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": [
@@ -95,7 +101,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -112,9 +118,26 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
+      "history": []
+    },
+    {
+      "id": "26-TA-2985",
+      "title": "Par Ministru kabineta atbildes vēstules projektu",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/3aaab3a9-ae65-4893-9b45-60cd94503c8d",
+      "type": "Ministru Kabineta vēstules projekts",
+      "status": "Iesniegts",
+      "ministry": "Finanšu ministrija",
+      "sent": "02.12.2026.",
+      "deadline": "",
+      "tags": [
+        "Pārējie projekti"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": false,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
       "history": []
     },
     {
@@ -129,7 +152,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -146,7 +169,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
       "history": [
@@ -169,7 +192,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
       "history": []
@@ -186,9 +209,26 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
+      "history": []
+    },
+    {
+      "id": "26-TA-2969 (IP)",
+      "title": "Par likumā noteiktā izņēmuma piemērošanu iepirkumam",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/e22974dd-d602-4b66-90f1-c4da854f050a",
+      "type": "Rīkojuma projekts",
+      "status": "Saskaņošana",
+      "ministry": "Klimata un enerģētikas ministrija",
+      "sent": "",
+      "deadline": "",
+      "tags": [
+        "Jānoskaidro"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": true,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
       "history": []
     },
     {
@@ -203,7 +243,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
@@ -220,7 +260,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
       "history": [
@@ -230,6 +270,23 @@
           "newStatus": "Iesniegts"
         }
       ]
+    },
+    {
+      "id": "26-TA-2962 (IP)",
+      "title": "Par atteikumu atļaut saglabāt Latvijas pilsonību",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/467d25a4-2343-4fc8-ae37-34967f20db60",
+      "type": "Rīkojuma projekts",
+      "status": "Saskaņošana",
+      "ministry": "Iekšlietu ministrija",
+      "sent": "",
+      "deadline": "",
+      "tags": [
+        "Pārējie projekti"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": true,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
+      "history": []
     },
     {
       "id": "26-TA-2961 (IP)",
@@ -243,7 +300,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-26T23:49:59.577352+00:00",
       "history": []
@@ -260,7 +317,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
@@ -277,7 +334,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-26T23:49:59.577352+00:00",
       "history": []
@@ -294,7 +351,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
@@ -304,17 +361,23 @@
       "title": "Grozījumi Ministru kabineta 2026. gada 15. maija rīkojumā Nr. 275 \"Par likumprojekta \"Par valsts budžetu 2027. gadam un budžeta ietvaru 2027., 2028., 2029. un 2030. gadam\" sagatavošanas grafiku\"",
       "url": "https://tapportals.mk.gov.lv/legal_acts/05902fe4-0c5e-484f-a0d4-3c39bf591d59",
       "type": "Rīkojuma (grozījumu) projekts",
-      "status": "Iesniegts",
+      "status": "Pieņemts",
       "ministry": "Finanšu ministrija",
       "sent": "27.11.2026.",
       "deadline": "",
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Iesniegts",
+          "newStatus": "Pieņemts"
+        }
+      ]
     },
     {
       "id": "26-TA-2951",
@@ -328,7 +391,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -345,9 +408,26 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
+      "history": []
+    },
+    {
+      "id": "26-TA-2947",
+      "title": "Par Latvijas prezidentūras Eiropas Savienības Padomē 2028. gada otrajā pusē koordinācijas padomi",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/d2905c97-ff2d-43a1-a9cb-2035ea9373e1",
+      "type": "Rīkojuma projekts",
+      "status": "Saskaņošana",
+      "ministry": "Ārlietu ministrija",
+      "sent": "02.12.2026.",
+      "deadline": "16.12.2026.",
+      "tags": [
+        "Pārējie projekti"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": false,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
       "history": []
     },
     {
@@ -362,7 +442,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
@@ -379,7 +459,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-26T15:11:25.405653+00:00",
       "history": [
@@ -402,7 +482,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -425,7 +505,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -448,7 +528,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -471,7 +551,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": [
@@ -494,7 +574,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -517,7 +597,7 @@
       "tags": [
         "Jānoskaidro"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": [
@@ -540,7 +620,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": [
@@ -563,7 +643,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": []
@@ -580,7 +660,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -603,7 +683,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-01T10:52:47.762867+00:00",
       "history": []
@@ -620,7 +700,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -630,6 +710,23 @@
           "newStatus": "Pieņemts"
         }
       ]
+    },
+    {
+      "id": "26-TA-2925 (IP)",
+      "title": "Aktuālais statuss par ražošanas projektu “EPSILON”",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/dcd9116a-b179-4244-ad9a-1a2115c60219",
+      "type": "Informatīvais ziņojums",
+      "status": "Saskaņošana",
+      "ministry": "Aizsardzības ministrija",
+      "sent": "",
+      "deadline": "",
+      "tags": [
+        "Pārējie projekti"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": true,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
+      "history": []
     },
     {
       "id": "26-TA-2924 (IP)",
@@ -643,7 +740,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -666,7 +763,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-23T08:59:57.232986+00:00",
       "history": []
@@ -683,7 +780,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -706,7 +803,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": [
@@ -734,7 +831,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-21T01:30:19.728302+00:00",
       "history": [
@@ -762,7 +859,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -779,7 +876,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-26T15:11:25.405653+00:00",
       "history": []
@@ -796,7 +893,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": []
@@ -813,9 +910,26 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-26T15:11:25.405653+00:00",
+      "history": []
+    },
+    {
+      "id": "26-TA-2912",
+      "title": "Grozījumi Ministru kabineta 2017. gada 23. maija noteikumos Nr. 264 \"Noteikumi par Profesiju klasifikatoru, profesijai atbilstošiem pamatuzdevumiem un kvalifikācijas pamatprasībām\"",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/8630c927-e3a7-4621-9677-d89f26ef8afe",
+      "type": "Noteikumu projekts",
+      "status": "Sabiedrības līdzdalība",
+      "ministry": "Labklājības ministrija",
+      "sent": "",
+      "deadline": "",
+      "tags": [
+        "Pārējie projekti"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": false,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
       "history": []
     },
     {
@@ -830,7 +944,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
       "history": []
@@ -847,7 +961,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": []
@@ -864,7 +978,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": []
@@ -881,7 +995,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": []
@@ -899,7 +1013,7 @@
         "Publiskā nauda",
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-26T15:11:25.405653+00:00",
       "history": []
@@ -917,7 +1031,7 @@
         "Publiskā nauda",
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T17:39:51.912652+00:00",
       "history": [
@@ -940,7 +1054,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": [
@@ -963,7 +1077,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
       "history": []
@@ -980,7 +1094,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-20T20:13:23.395221+00:00",
       "history": [
@@ -1001,17 +1115,23 @@
       "title": "Par atļauju nacionālajai drošībai nozīmīgas komercsabiedrības uzņēmuma pārejai",
       "url": "https://tapportals.mk.gov.lv/legal_acts/feb6eff1-76b3-4845-b5ac-bf89dc4f8b9a",
       "type": "Rīkojuma projekts",
-      "status": "Saskaņošana",
+      "status": "Iesniegts",
       "ministry": "Ekonomikas ministrija",
       "sent": "",
       "deadline": "",
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-25T22:29:37.400147+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Saskaņošana",
+          "newStatus": "Iesniegts"
+        }
+      ]
     },
     {
       "id": "26-TA-2897",
@@ -1025,7 +1145,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-21T09:46:46.271029+00:00",
       "history": [
@@ -1048,7 +1168,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-18T21:54:38.423215+00:00",
       "history": [
@@ -1076,7 +1196,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1104,7 +1224,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1132,7 +1252,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1149,21 +1269,45 @@
       ]
     },
     {
+      "id": "26-TA-2887",
+      "title": "Par atļauju Iekšlietu ministrijai (Nodokļu un muitas policijai) uzņemties valsts budžeta ilgtermiņa saistības un īstenot Eiropas Savienības programmas \"Savienības Krāpšanas apkarošanas programma\" (Union Anti-Fraud Programme (EUAF)) līdzfinansēto projektu \"Nodokļu un muitas policijas digitālās kriminālistikas spēju pilnveide\"",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/36ed9958-4b74-48b7-91ac-4720636e3279",
+      "type": "Informatīvais ziņojums",
+      "status": "Saskaņošana",
+      "ministry": "Iekšlietu ministrija",
+      "sent": "03.12.2026.",
+      "deadline": "17.12.2026.",
+      "tags": [
+        "Publiskā nauda",
+        "Sabiedrības intereses"
+      ],
+      "checked": "2026-12-03T11:31:07.371198+00:00",
+      "restricted": false,
+      "firstSeen": "2026-12-03T11:31:07.371198+00:00",
+      "history": []
+    },
+    {
       "id": "26-TA-2886",
       "title": "Par Latvijas Nacionālās sporta padomes sastāvu",
       "url": "https://tapportals.mk.gov.lv/legal_acts/7d615229-7212-460e-a367-df218f231d40",
       "type": "Rīkojuma projekts",
-      "status": "Saskaņošana",
+      "status": "Iesniegts",
       "ministry": "Izglītības un zinātnes ministrija",
-      "sent": "01.12.2026.",
-      "deadline": "04.12.2026.",
+      "sent": "03.12.2026.",
+      "deadline": "",
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-12-02T08:59:26.179494+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Saskaņošana",
+          "newStatus": "Iesniegts"
+        }
+      ]
     },
     {
       "id": "26-TA-2884 (IP)",
@@ -1177,7 +1321,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-20T20:13:23.395221+00:00",
       "history": [
@@ -1205,7 +1349,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-20T11:33:56.545837+00:00",
       "history": [
@@ -1228,7 +1372,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -1245,7 +1389,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": []
@@ -1262,7 +1406,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-20T20:13:23.395221+00:00",
       "history": [
@@ -1285,7 +1429,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": [
@@ -1313,7 +1457,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": [
@@ -1336,7 +1480,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T22:20:12.437051+00:00",
       "history": []
@@ -1353,7 +1497,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-18T13:55:50.680329+00:00",
       "history": []
@@ -1370,7 +1514,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-25T22:29:37.400147+00:00",
       "history": [
@@ -1393,7 +1537,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": [
@@ -1416,7 +1560,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": [
@@ -1439,7 +1583,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": [
@@ -1462,7 +1606,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": [
@@ -1485,7 +1629,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": [
@@ -1508,7 +1652,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": [
@@ -1532,14 +1676,20 @@
       "status": "Saskaņošana",
       "ministry": "Iekšlietu ministrija",
       "sent": "17.11.2026.",
-      "deadline": "02.12.2026.",
+      "deadline": "07.12.2026.",
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Saskaņošana",
+          "newStatus": "Saskaņošana"
+        }
+      ]
     },
     {
       "id": "26-TA-2855",
@@ -1553,7 +1703,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -1570,7 +1720,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-19T13:00:45.571004+00:00",
       "history": []
@@ -1580,17 +1730,23 @@
       "title": "Par apropriācijas pārdali",
       "url": "https://tapportals.mk.gov.lv/legal_acts/a0e8f44a-95ca-4e53-b080-43fb27173805",
       "type": "Rīkojuma projekts",
-      "status": "Saskaņošana",
+      "status": "Iesniegts",
       "ministry": "Klimata un enerģētikas ministrija",
-      "sent": "27.11.2026.",
-      "deadline": "02.12.2026.",
+      "sent": "02.12.2026.",
+      "deadline": "",
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T18:56:34.235766+00:00",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-03T11:31:07.371198+00:00",
+          "status": "Saskaņošana",
+          "newStatus": "Iesniegts"
+        }
+      ]
     },
     {
       "id": "26-TA-2852",
@@ -1604,7 +1760,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-25T22:29:37.400147+00:00",
       "history": [
@@ -1627,7 +1783,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1650,7 +1806,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": [
@@ -1678,7 +1834,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-13T16:19:29.531586+00:00",
       "history": []
@@ -1695,7 +1851,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T22:20:12.437051+00:00",
       "history": []
@@ -1712,7 +1868,7 @@
       "tags": [
         "Sabiedrības intereses"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-27T08:25:31.486830+00:00",
       "history": [
@@ -1740,7 +1896,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-25T22:29:37.400147+00:00",
       "history": []
@@ -1757,7 +1913,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-16T09:38:40.372981+00:00",
       "history": [
@@ -1780,7 +1936,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-16T20:26:45.759862+00:00",
       "history": []
@@ -1797,7 +1953,7 @@
       "tags": [
         "Publiskā nauda"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1820,7 +1976,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-17T13:21:25.020904+00:00",
       "history": [
@@ -1843,7 +1999,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": true,
       "firstSeen": "2026-11-12T09:48:27.300814+00:00",
       "history": [
@@ -1866,7 +2022,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-24T05:59:27.270559+00:00",
       "history": []
@@ -1883,7 +2039,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-30T21:27:06.504475+00:00",
       "history": []
@@ -1900,7 +2056,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-12T18:18:20.365335+00:00",
       "history": [
@@ -1928,7 +2084,7 @@
       "tags": [
         "Pārējie projekti"
       ],
-      "checked": "2026-12-02T08:59:26.179494+00:00",
+      "checked": "2026-12-03T11:31:07.371198+00:00",
       "restricted": false,
       "firstSeen": "2026-11-12T09:48:27.300814+00:00",
       "history": []
@@ -13732,6 +13888,14 @@
   ],
   "meetings": [
     {
+      "url": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/cb1784f6-ba87-48d8-b5a0-405969e924ce",
+      "fields": {
+        "Datums": "08.12.2026. 12:00",
+        "Nosaukums": "Ministru kabineta 08.12.2026. sēde",
+        "Protokols": ""
+      }
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/192fb17f-f9f8-4c7e-b177-eea8a237892b",
       "fields": {
         "Datums": "01.12.2026. 12:00",
@@ -13785,14 +13949,6 @@
         "Datums": "27.10.2026. 12:00",
         "Nosaukums": "Ministru kabineta 27.10.2026. sēde",
         "Protokols": "Nr. 60"
-      }
-    },
-    {
-      "url": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/6936fdd0-72d6-4dc1-bf8a-77b3ca81c45b",
-      "fields": {
-        "Datums": "20.10.2026. 12:00",
-        "Nosaukums": "Ministru kabineta 20.10.2026. sēde",
-        "Protokols": "Nr. 59"
       }
     }
   ]

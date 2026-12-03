@@ -1,29 +1,34 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/77217219-1e61-4a93-a9f8-ba6029c68daf",
   "title": "26-TA-2592 TAP ieraksts",
-  "checked": "2026-12-02T09:06:57.727295+00:00",
+  "checked": "2026-12-03T11:36:25.547599+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Sandra Kasparenko (VM) Dokumenti Rīkojuma projekts Anotācija (ex-ante) MK sēdes protokollēmuma projekts Saskaņojumi FM - 06.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "ad75d64e7d1e060cd98888fbe12520fb2d674af024fab7e87fd8d242d1bead05",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Sandra Kasparenko (VM) Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Saskaņojumi FM - 06.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "73f73d4ffddde3072cee7fd2de252637d55db5c42e4be71a114cd5bea0fcea6a",
   "history": [
     {
       "at": "2026-12-02T09:06:57.727295+00:00",
       "previousHash": "45bd5bc4d7e2428fabc9f256be618d1ef5ce6d0248cd19352976bb2a1fa52b6f",
       "hash": "ad75d64e7d1e060cd98888fbe12520fb2d674af024fab7e87fd8d242d1bead05"
+    },
+    {
+      "at": "2026-12-03T11:36:25.547599+00:00",
+      "previousHash": "ad75d64e7d1e060cd98888fbe12520fb2d674af024fab7e87fd8d242d1bead05",
+      "hash": "73f73d4ffddde3072cee7fd2de252637d55db5c42e4be71a114cd5bea0fcea6a"
     }
   ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/fb5bcc22-084b-4b42-b1d4-3a77a5996ec5/preview",
-      "title": "Rīkojuma projekts"
-    },
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/34c7c1dd-c942-424c-b7a3-c458fc036c94",
-      "title": "Anotācija (ex-ante)"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/7b8f77b3-1bec-42c3-9851-8abb76a819ce/preview",
       "title": "MK sēdes protokollēmuma projekts"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/annotation/34c7c1dd-c942-424c-b7a3-c458fc036c94",
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/91f14ff8-d7a4-48d1-ab98-8a44b0b0b46f",
@@ -34,7 +39,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts ",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Sandra Kasparenko (VM) Dokumenti Rīkojuma projekts Anotācija (ex-ante) MK sēdes protokollēmuma projekts Saskaņojumi FM - 06.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Sandra Kasparenko (VM) Dokumenti Rīkojuma projekts Anotācija (ex-ante) MK sēdes protokollēmuma projekts Saskaņojumi FM - 06.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2592 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora ''74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums'' programmas 22.00.00 ''Valsts ārējās robežas drošības pasākumu nodrošināšana'' uz Veselības ministrijas budžetu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Sandra Kasparenko (VM) Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Saskaņojumi FM - 06.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts"
   ]
 }

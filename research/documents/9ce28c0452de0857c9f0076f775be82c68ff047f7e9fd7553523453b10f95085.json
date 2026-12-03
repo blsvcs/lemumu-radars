@@ -1,29 +1,34 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/9bcfb9d0-e857-4993-ba16-1a82cd4bd05f",
   "title": "26-TA-2638 TAP ieraksts",
-  "checked": "2026-12-02T09:06:20.328072+00:00",
+  "checked": "2026-12-03T11:35:51.168702+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Līga Rozenberga (VNI) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi IZM - 07.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "219304755c06f91d4af74cd0ae1b9c14210f0a5de75ea574c396e1a4374dbf54",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Līga Rozenberga (VNI) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Saskaņojumi IZM - 07.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "72a29c97f0bf7a2d5b55a84cd2a5bc130080d44fb4da3dd64b903c979ff54712",
   "history": [
     {
       "at": "2026-12-02T09:06:20.328072+00:00",
       "previousHash": "e9779c241606dd4494fa18c617ac172b26bc8ffad39a24f68a6da347bb99a0bb",
       "hash": "219304755c06f91d4af74cd0ae1b9c14210f0a5de75ea574c396e1a4374dbf54"
+    },
+    {
+      "at": "2026-12-03T11:35:51.168702+00:00",
+      "previousHash": "219304755c06f91d4af74cd0ae1b9c14210f0a5de75ea574c396e1a4374dbf54",
+      "hash": "72a29c97f0bf7a2d5b55a84cd2a5bc130080d44fb4da3dd64b903c979ff54712"
     }
   ],
   "links": [
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/4c96fb64-bbff-4bce-a550-def798a54c07",
-      "title": "Anotācija (ex-ante)"
-    },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/83ffa3b0-d6b6-4044-816e-2c7cb74bb5c0/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
+      "url": "https://tapportals.mk.gov.lv/annotation/4c96fb64-bbff-4bce-a550-def798a54c07",
+      "title": "Anotācija"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ced8f4ee-5358-4a95-8bff-b940e8f25366/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/e2369f6f-2bb0-419d-99e4-f0d3d1505172",
@@ -34,7 +39,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības s",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Līga Rozenberga (VNI) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi IZM - 07.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņ"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Līga Rozenberga (VNI) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi IZM - 07.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņ",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2638 Tiesību akta nosaukums Par telpu Kaļķu ielā 11A, Rīgā, nodošanu bezatlīdzības lietošanā sabiedriskā labuma organizācijai – nodibinājumam \"Iespējamā misija\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Līga Rozenberga (VNI) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Saskaņojumi IZM - 07.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.10.2026. 06.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts"
   ]
 }
