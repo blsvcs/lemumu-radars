@@ -1,15 +1,20 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/097461a2-ab1f-489c-bd39-1946994cb72c",
   "title": "26-TA-2334 TAP ieraksts",
-  "checked": "2026-12-04T07:59:25.067980+00:00",
+  "checked": "2026-12-04T17:03:52.614351+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2334 Tiesību akta nosaukums Par valstij piederošā nekustamā īpašuma \"Ezera iela 5\" Ķekavas pagastā, Ķekavas novadā, nodošanu Ķekavas novada pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti MK sēdes protokollēmuma projekts Rīkojuma projekts Anotācija (ex-ante) Papildu dokumenti (Lēmums) Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Izziņa Saskaņojumi FM - 06.10.2026. LPS - 06.10.2026. VARAM - 06.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.09.2026. 07.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "d4b3ce3af4dfecb0424cf328c057ffe1e4033293cf192ebbd907b3c9dd9c39a7",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2334 Tiesību akta nosaukums Par valstij piederošā nekustamā īpašuma \"Ezera iela 5\" Ķekavas pagastā, Ķekavas novadā, nodošanu Ķekavas novada pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Papildu dokumenti (Lēmums) Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Izziņa Saskaņojumi FM - 06.10.2026. LPS - 06.10.2026. VARAM - 06.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.09.2026. 07.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "ab782080c3fc36c8487724d6131d60a5f49adae8768d0ca8c1149d81994c461f",
   "history": [
     {
       "at": "2026-12-02T09:06:49.334992+00:00",
       "previousHash": "706c138c5feaf428ab3824f8983191d73464a76f9a285b90283b0b8592ec416b",
       "hash": "d4b3ce3af4dfecb0424cf328c057ffe1e4033293cf192ebbd907b3c9dd9c39a7"
+    },
+    {
+      "at": "2026-12-04T17:03:52.614351+00:00",
+      "previousHash": "d4b3ce3af4dfecb0424cf328c057ffe1e4033293cf192ebbd907b3c9dd9c39a7",
+      "hash": "ab782080c3fc36c8487724d6131d60a5f49adae8768d0ca8c1149d81994c461f"
     }
   ],
   "links": [
@@ -18,12 +23,12 @@
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/5ac5edc1-f2b2-47a1-aad6-5000bd77d7d7/preview",
-      "title": "Rīkojuma projekts"
+      "url": "https://tapportals.mk.gov.lv/annotation/52be8e45-cd75-45de-b25b-6d03cd4b4d22",
+      "title": "Anotācija"
     },
     {
-      "url": "https://tapportals.mk.gov.lv/annotation/52be8e45-cd75-45de-b25b-6d03cd4b4d22",
-      "title": "Anotācija (ex-ante)"
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/5ac5edc1-f2b2-47a1-aad6-5000bd77d7d7/preview",
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/aec0a550-752c-4a57-a835-8a97b0710494/download",
@@ -54,5 +59,11 @@
       "title": "VARAM - 06.10.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2334 Tiesību akta nosaukums Par valstij piederošā nekustamā īpašuma \"Ezera iela 5\" Ķekavas pagastā, Ķekavas novadā, nodošanu Ķekavas novada pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti MK sēdes protokollēmuma projekts Rīkojuma projekts Anotācija (ex-ante) Papildu dokumenti (Lēmums) Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Izziņa Saskaņojumi FM - 06.10.2026. LPS - 06.10.2026. VARAM - 06.10.2026. Saskaņošana Piep",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2334 Tiesību akta nosaukums Par valstij piederošā nekustamā īpašuma \"Ezera iela 5\" Ķekavas pagastā, Ķekavas novadā, nodošanu Ķekavas novada pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Papildu dokumenti (Lēmums) Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Izziņa Saskaņojumi FM - 06.10.2026. LPS - 06.10.2026. VARAM - 06.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.09.2026. 07.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokol"
+  ]
 }

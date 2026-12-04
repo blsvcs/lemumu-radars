@@ -1,29 +1,34 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/c977b484-0c2b-4ede-874e-0de3312a652e",
   "title": "26-TA-2246 TAP ieraksts",
-  "checked": "2026-12-04T07:59:24.938966+00:00",
+  "checked": "2026-12-04T17:03:52.169467+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2246 Tiesību akta nosaukums Par nekustamā īpašuma \"Mežķeizari\" Salaspils pagastā, Salaspils novadā, un \"Lejasķeizari\" Salaspils pagastā, Salaspils novadā, atsavināšanu projekta \"Eiropas standarta platuma 1435 mm dzelzceļa līnijas izbūve \"Rail Baltica\" koridorā caur Igauniju, Latviju un Lietuvu\" īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Dzelzceļa politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Inga Mediņa (SAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi FM - 13.11.2026. TM - 12.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 02.11.2026. 16.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "98dfd5c902666b20c73904aa3226501caa9ea2cc61d6da360ef926125dc72abb",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2246 Tiesību akta nosaukums Par nekustamā īpašuma \"Mežķeizari\" Salaspils pagastā, Salaspils novadā, un \"Lejasķeizari\" Salaspils pagastā, Salaspils novadā, atsavināšanu projekta \"Eiropas standarta platuma 1435 mm dzelzceļa līnijas izbūve \"Rail Baltica\" koridorā caur Igauniju, Latviju un Lietuvu\" īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Dzelzceļa politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Inga Mediņa (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Saskaņojumi FM - 13.11.2026. TM - 12.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 02.11.2026. 16.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "1f4426c87cfed6c2b2d64115830a4f392babbf8669753e3807d32e25faf24a61",
   "history": [
     {
       "at": "2026-12-02T09:06:48.925329+00:00",
       "previousHash": "e8f998f854edc2dafedf0867448e62e7b322efd5843050e07335e01605c3a8b0",
       "hash": "98dfd5c902666b20c73904aa3226501caa9ea2cc61d6da360ef926125dc72abb"
+    },
+    {
+      "at": "2026-12-04T17:03:52.169467+00:00",
+      "previousHash": "98dfd5c902666b20c73904aa3226501caa9ea2cc61d6da360ef926125dc72abb",
+      "hash": "1f4426c87cfed6c2b2d64115830a4f392babbf8669753e3807d32e25faf24a61"
     }
   ],
   "links": [
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/8111c20e-e29c-4872-a67d-6cc506f4fd6d",
-      "title": "Anotācija (ex-ante)"
-    },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0dd9b2c5-fb91-49fd-a173-fb3bd1b9cd50/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
+      "url": "https://tapportals.mk.gov.lv/annotation/8111c20e-e29c-4872-a67d-6cc506f4fd6d",
+      "title": "Anotācija"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4def2dfa-bb55-46bc-a6f5-0e6fb898877a/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/0456fe54-d45a-41b3-8d7b-48cef5f23b65",
@@ -34,5 +39,11 @@
       "title": "TM - 12.11.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2246 Tiesību akta nosaukums Par nekustamā īpašuma \"Mežķeizari\" Salaspils pagastā, Salaspils novadā, un \"Lejasķeizari\" Salaspils pagastā, Salaspils novadā, atsavināšanu projekta \"Eiropas standarta platuma 1435 mm dzelzceļa līnijas izbūve \"Rail Baltica\" koridorā caur Igauniju, Latviju un Lietuvu\" īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Dzelzceļa politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Inga Mediņa (SAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi FM - 13.11.2026. TM - 12.11.2026. Sa",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2246 Tiesību akta nosaukums Par nekustamā īpašuma \"Mežķeizari\" Salaspils pagastā, Salaspils novadā, un \"Lejasķeizari\" Salaspils pagastā, Salaspils novadā, atsavināšanu projekta \"Eiropas standarta platuma 1435 mm dzelzceļa līnijas izbūve \"Rail Baltica\" koridorā caur Igauniju, Latviju un Lietuvu\" īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Dzelzceļa politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Inga Mediņa (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Saskaņojumi FM - 13.11.2026. TM - 12.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 02.11.2026. 16.11.2026. Sēdes/Sanāksmes Datums Nosaukums St"
+  ]
 }

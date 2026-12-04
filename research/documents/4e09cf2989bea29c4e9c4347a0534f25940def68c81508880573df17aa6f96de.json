@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/bd2156d1-98c4-453f-850c-377e588880c7",
   "title": "26-TA-2838 TAP ieraksts",
-  "checked": "2026-12-04T07:59:32.185800+00:00",
+  "checked": "2026-12-04T17:03:59.900333+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2838 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Tieslietu ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Matīss Jākobsons (SAB) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi FM - 17.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "a1c8c5daf9f4354ae5782c1ad00d41d014428d4171e8abd29158e09a0d3c052a",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2838 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Tieslietu ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Matīss Jākobsons (SAB) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Saskaņojumi FM - 17.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "d4c1cc2c0752198bb6221e4aec79b8028e949aa0fb4ecf8d2de3872a76f7be30",
   "history": [
     {
       "at": "2026-12-01T10:59:38.544768+00:00",
@@ -15,25 +15,36 @@
       "at": "2026-12-02T09:06:56.726203+00:00",
       "previousHash": "0009d4d435fcfbf2269a8f5f946bc97652e41f77c5b2a0d9d5748ada2410802a",
       "hash": "a1c8c5daf9f4354ae5782c1ad00d41d014428d4171e8abd29158e09a0d3c052a"
+    },
+    {
+      "at": "2026-12-04T17:03:59.900333+00:00",
+      "previousHash": "a1c8c5daf9f4354ae5782c1ad00d41d014428d4171e8abd29158e09a0d3c052a",
+      "hash": "d4c1cc2c0752198bb6221e4aec79b8028e949aa0fb4ecf8d2de3872a76f7be30"
     }
   ],
   "links": [
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/225b0b5e-e09e-4e8f-83df-41090b55e8db",
-      "title": "Anotācija (ex-ante)"
-    },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ea6a6f36-5bdb-4c6c-8c40-cce8f8be108c/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/3b051ef3-2416-4f67-b326-488b598bda94/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/annotation/225b0b5e-e09e-4e8f-83df-41090b55e8db",
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/46f3b5e7-87f0-4aaa-bb02-e15a749bace1",
       "title": "FM - 17.11.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2838 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Tieslietu ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Matīss Jākobsons (SAB) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi FM - 17.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2838 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Tieslietu ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Matīss Jākobsons (SAB) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Saskaņojumi FM - 17.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts"
+  ]
 }
