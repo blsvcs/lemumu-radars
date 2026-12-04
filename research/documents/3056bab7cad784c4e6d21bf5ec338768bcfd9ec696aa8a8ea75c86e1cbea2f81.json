@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/8abbeddb-a60a-4c8c-8ffd-8e317a3e1022",
   "title": "26-TA-2496 TAP ieraksts",
-  "checked": "2026-12-03T11:35:29.546012+00:00",
+  "checked": "2026-12-04T07:58:35.708937+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Dokumenti MK sēdes protokollēmuma projekts Noteikumi Anotācija Noteikumi (konsolidētā versija) Izziņa Saskaņojumi FM - 29.10.2026. TM - 29.10.2026. VM - 29.10.2026. LDDK - 03.11.2026. LTRK - 03.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 19.10.2026. 02.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "64484dff28c10e4c59f642094cfc476ccd9b245d640adb0b5de6271e537787ea",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Publikācijas datums vestnesis.lv 04.12.2026. Publikācijas nr. vestnesis.lv 2026/234.3 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/234.3 Dokumenti MK sēdes protokollēmuma projekts Anotācija Noteikumi Noteikumi (konsolidētā versija) Izziņa Saskaņojumi FM - 29.10.2026. TM - 29.10.2026. VM - 29.10.2026. LDDK - 03.11.2026. LTRK - 03.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 19.10.2026. 02.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "8ffdd32a8826f304631cd69789fb1564b02160269c9fe0f21084d5e99d286858",
   "history": [
     {
       "at": "2026-12-02T09:05:56.940882+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-03T11:35:29.546012+00:00",
       "previousHash": "f183ebf815a273d824954950b6773047aeeed10299ddcbd25da87a1ef3b21f31",
       "hash": "64484dff28c10e4c59f642094cfc476ccd9b245d640adb0b5de6271e537787ea"
+    },
+    {
+      "at": "2026-12-04T07:58:35.708937+00:00",
+      "previousHash": "64484dff28c10e4c59f642094cfc476ccd9b245d640adb0b5de6271e537787ea",
+      "hash": "8ffdd32a8826f304631cd69789fb1564b02160269c9fe0f21084d5e99d286858"
     }
   ],
   "links": [
@@ -23,12 +28,12 @@
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/737c590f-df00-4410-a908-bfc3e6b054be/preview",
-      "title": "Noteikumi"
-    },
-    {
       "url": "https://tapportals.mk.gov.lv/annotation/d3838269-5a0e-4851-a2e1-e906a9301a4f",
       "title": "Anotācija"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/737c590f-df00-4410-a908-bfc3e6b054be/preview",
+      "title": "Noteikumi"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/5c8c5c27-6e1e-4f2e-a285-ef97d78c82ce/preview",
@@ -63,7 +68,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Noteikumu (grozījumu) projekts Noteikumu konsolidētā versija Izziņa Saskaņojumi FM - 29.10.2026. TM - 29.10.2026. VM - 29.",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Dokumenti MK sēdes protokollēmuma projekts Noteikumi Anotācija Noteikumi (konsolidētā versija) Izziņa Saskaņojumi FM - 29.10.2026. TM - 29.10.2026. VM - 29.10.2026. LDDK - 03.11.2026. LTRK - 03.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 19.10.2026. 02.11.20"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Dokumenti MK sēdes protokollēmuma projekts Noteikumi Anotācija Noteikumi (konsolidētā versija) Izziņa Saskaņojumi FM - 29.10.2026. TM - 29.10.2026. VM - 29.10.2026. LDDK - 03.11.2026. LTRK - 03.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 19.10.2026. 02.11.20",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2496 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 14. aprīļa noteikumos Nr. 182 \"Noteikumi par higiēnas prasībām tetovēšanas un pīrsinga pakalpojumu sniegšanai un speciālajām prasībām tetovēšanas līdzekļiem\" Uzdevumi 26-UZ-431 26-UZ-432 Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Industrijas un pakalpojumu politika Pieejamības statuss Vispārpieejams Sagatavotājs Juris Bulāns (EM) Publikācijas datums vestnesis.lv 04.12.2026. Publikācijas nr. vestnesis.lv 2026/234.3 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/234.3 Dokumenti MK sēdes protokollēmuma projekts Anotācija Noteikumi Noteikumi (konsolidētā versija) Izziņa Saskaņo"
   ]
 }
