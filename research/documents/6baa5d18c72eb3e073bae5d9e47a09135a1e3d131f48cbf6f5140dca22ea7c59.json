@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/8c7bfca9-e0a7-443d-bd2d-90ff184b749b",
   "title": "26-TA-1660 TAP ieraksts",
-  "checked": "2026-12-07T03:33:21.592883+00:00",
+  "checked": "2026-12-07T15:19:59.438474+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-1660 Tiesību akta nosaukums Par valsts nekustamā īpašuma Krustpils ielā 63C, Rīgā, nodošanu Rīgas valstspilsētas pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Valsts īpašumu pārvaldība Pieejamības statuss Vispārpieejams Sagatavotājs Katrīna Killa (Possessor) Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Izziņa Saskaņojumi FM - 02.10.2026. LPS - 29.09.2026. LPS - 30.10.2026. FM - 04.11.2026. TM - 21.09.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 18.09.2026. 02.10.2026. 27.10.2026. 03.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "f2725f399712bf1bf5343c4de00fc638ca880cff5335933325281cfb1a72da11",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-1660 Tiesību akta nosaukums Par valsts nekustamā īpašuma Krustpils ielā 63C, Rīgā, nodošanu Rīgas valstspilsētas pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Valsts īpašumu pārvaldība Pieejamības statuss Vispārpieejams Sagatavotājs Katrīna Killa (Possessor) Publikācijas datums vestnesis.lv 07.12.2026. Publikācijas nr. vestnesis.lv 2026/235.3 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/235.3 Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Izziņa Saskaņojumi FM - 02.10.2026. LPS - 29.09.2026. LPS - 30.10.2026. FM - 04.11.2026. TM - 21.09.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 18.09.2026. 02.10.2026. 27.10.2026. 03.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "aaf94a3c51ac3f4ddcc7cd1ad0a2bb3c3976b62d22848876aa539d1ddba20fbe",
   "history": [
     {
       "at": "2026-12-02T09:06:12.199966+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-03T11:35:43.190360+00:00",
       "previousHash": "60482838a2299f8c926d9e5e5fa5b1f7f8d663b54834ba47444b45e9cbbc0114",
       "hash": "f2725f399712bf1bf5343c4de00fc638ca880cff5335933325281cfb1a72da11"
+    },
+    {
+      "at": "2026-12-07T15:19:59.438474+00:00",
+      "previousHash": "f2725f399712bf1bf5343c4de00fc638ca880cff5335933325281cfb1a72da11",
+      "hash": "aaf94a3c51ac3f4ddcc7cd1ad0a2bb3c3976b62d22848876aa539d1ddba20fbe"
     }
   ],
   "links": [
@@ -55,5 +60,11 @@
       "title": "TM - 21.09.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-1660 Tiesību akta nosaukums Par valsts nekustamā īpašuma Krustpils ielā 63C, Rīgā, nodošanu Rīgas valstspilsētas pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Valsts īpašumu pārvaldība Pieejamības statuss Vispārpieejams Sagatavotājs Katrīna Killa (Possessor) Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Izziņa Saskaņojumi FM - 02.10.2026. LPS - 29.09.2026. LPS - 30.10.2026. FM - 04.11.2026. TM - 21.09.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 18.09.2026. 02.10.2026. 27.10.2026. 03.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-1660 Tiesību akta nosaukums Par valsts nekustamā īpašuma Krustpils ielā 63C, Rīgā, nodošanu Rīgas valstspilsētas pašvaldības īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Valsts īpašumu pārvaldība Pieejamības statuss Vispārpieejams Sagatavotājs Katrīna Killa (Possessor) Publikācijas datums vestnesis.lv 07.12.2026. Publikācijas nr. vestnesis.lv 2026/235.3 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/235.3 Dokumenti Rīkojums MK sēdes protokollēmuma projekts Anotācija Izziņa Saskaņojumi FM - 02.10.2026. LPS - 29.09.2026. LPS - 30.10.2026. FM - 04.11.2026. TM - 21.09.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 18.09.2026. 02.10.2026."
+  ]
 }

@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/bb77e4ee-e6c6-4878-ae5f-7b166d0cbf2c",
   "title": "26-TA-2572 TAP ieraksts",
-  "checked": "2026-12-07T03:34:05.897923+00:00",
+  "checked": "2026-12-07T15:20:42.051710+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2572 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 30.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.10.2026. 30.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "731116ddb109c77dc709a35ddd24b81ada65c780c7d6a7283c86679d835dfee1",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2572 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Publikācijas datums vestnesis.lv 07.12.2026. Publikācijas nr. vestnesis.lv 2026/235.9 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/235.9 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 30.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.10.2026. 30.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "1a83720daa51a3632e0146fe7843e42713d92f66b84ddc989d23dd8e033550cd",
   "history": [
     {
       "at": "2026-12-02T09:06:58.336344+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-03T11:36:25.709807+00:00",
       "previousHash": "36acae0ec927d6ac1159e88d2984e86305acd3b0faf983f4b8025b53c580975c",
       "hash": "731116ddb109c77dc709a35ddd24b81ada65c780c7d6a7283c86679d835dfee1"
+    },
+    {
+      "at": "2026-12-07T15:20:42.051710+00:00",
+      "previousHash": "731116ddb109c77dc709a35ddd24b81ada65c780c7d6a7283c86679d835dfee1",
+      "hash": "1a83720daa51a3632e0146fe7843e42713d92f66b84ddc989d23dd8e033550cd"
     }
   ],
   "links": [
@@ -39,5 +44,11 @@
       "title": "FM - 30.10.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2572 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 30.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.10.2026. 30.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2572 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Publikācijas datums vestnesis.lv 07.12.2026. Publikācijas nr. vestnesis.lv 2026/235.9 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/235.9 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 30.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.10.2026. 30.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026"
+  ]
 }
