@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/45ba6d86-0c9d-4ed8-af15-f556d531e6e5",
   "title": "26-TA-2511 TAP ieraksts",
-  "checked": "2026-12-07T15:20:29.352231+00:00",
+  "checked": "2026-12-08T04:29:12.005958+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2511 Tiesību akta nosaukums Par nekustamā īpašuma \"Auči\" Codes pagastā, Bauskas novadā, daļas pirkšanu valsts galvenā autoceļa A7 \"Rīga–Bauska–Lietuvas robeža (Grenctāle)\" posma Ķekavas apvedceļš–Bauska, ieskaitot Iecavas un Bauskas apvedceļu, būvniecības projekta īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Anda Dundure (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 23.10.2026. TM - 16.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 12.10.2026. 26.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
-  "hash": "75fe39b2a7d748d71b9d5c9eaf615f9bf6991406fa3efce5081799f7f8361a3b",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2511 Tiesību akta nosaukums Par nekustamā īpašuma \"Auči\" Codes pagastā, Bauskas novadā, daļas pirkšanu valsts galvenā autoceļa A7 \"Rīga–Bauska–Lietuvas robeža (Grenctāle)\" posma Ķekavas apvedceļš–Bauska, ieskaitot Iecavas un Bauskas apvedceļu, būvniecības projekta īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Anda Dundure (SAM) Publikācijas datums vestnesis.lv 08.12.2026. Publikācijas nr. vestnesis.lv 2026/236.8 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/236.8 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 23.10.2026. TM - 16.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 12.10.2026. 26.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts",
+  "hash": "3c33798b978b6c7231f42dbb95775bb48fb57ec38db82434340d019a8160302d",
   "history": [
     {
       "at": "2026-12-02T09:06:45.310734+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-04T17:03:49.534827+00:00",
       "previousHash": "c5a91bb1a0f8947a1afafb14d4b4c0d51f24221943f011915b43c5e3d62293c1",
       "hash": "75fe39b2a7d748d71b9d5c9eaf615f9bf6991406fa3efce5081799f7f8361a3b"
+    },
+    {
+      "at": "2026-12-08T04:29:12.005958+00:00",
+      "previousHash": "75fe39b2a7d748d71b9d5c9eaf615f9bf6991406fa3efce5081799f7f8361a3b",
+      "hash": "3c33798b978b6c7231f42dbb95775bb48fb57ec38db82434340d019a8160302d"
     }
   ],
   "links": [
@@ -43,5 +48,11 @@
       "title": "TM - 16.10.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2511 Tiesību akta nosaukums Par nekustamā īpašuma \"Auči\" Codes pagastā, Bauskas novadā, daļas pirkšanu valsts galvenā autoceļa A7 \"Rīga–Bauska–Lietuvas robeža (Grenctāle)\" posma Ķekavas apvedceļš–Bauska, ieskaitot Iecavas un Bauskas apvedceļu, būvniecības projekta īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Anda Dundure (SAM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 23.10.2026. TM - 16.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 12.10.2026. 26.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2511 Tiesību akta nosaukums Par nekustamā īpašuma \"Auči\" Codes pagastā, Bauskas novadā, daļas pirkšanu valsts galvenā autoceļa A7 \"Rīga–Bauska–Lietuvas robeža (Grenctāle)\" posma Ķekavas apvedceļš–Bauska, ieskaitot Iecavas un Bauskas apvedceļu, būvniecības projekta īstenošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Anda Dundure (SAM) Publikācijas datums vestnesis.lv 08.12.2026. Publikācijas nr. vestnesis.lv 2026/236.8 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/236.8 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 23.10.2"
+  ]
 }
