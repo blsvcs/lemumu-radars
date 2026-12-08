@@ -1,15 +1,20 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/38663abe-2de2-4ec1-bf97-1391bf3deea3",
   "title": "26-TA-2943 (IP) TAP ieraksts",
-  "checked": "2026-12-08T04:28:22.418636+00:00",
+  "checked": "2026-12-08T16:46:39.119985+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2943 (IP) Tiesību akta nosaukums Par Ministru kabineta piekrišanu balsojumam Eiropas Stabilitātes mehānisma Valdes sēdē Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00)",
-  "hash": "a9aff6445d51c60767c729b1e4c60262c6fdbf5b9684ab5971cbdc219c1b3ab1",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2943 (IP) Tiesību akta nosaukums Par Ministru kabineta piekrišanu balsojumam Eiropas Stabilitātes mehānisma Valdes sēdē Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+  "hash": "3a530b030b3e9b35139b8c1c30e00fa2d24c23fc25bce91a0a3dd58150cf3ebd",
   "history": [
     {
       "at": "2026-12-07T15:19:37.883983+00:00",
       "previousHash": "a5e905bec865f9bb2d01ce8c73d3309561771467bda3479677dd43bffbaba24d",
       "hash": "a9aff6445d51c60767c729b1e4c60262c6fdbf5b9684ab5971cbdc219c1b3ab1"
+    },
+    {
+      "at": "2026-12-08T16:46:39.119985+00:00",
+      "previousHash": "a9aff6445d51c60767c729b1e4c60262c6fdbf5b9684ab5971cbdc219c1b3ab1",
+      "hash": "3a530b030b3e9b35139b8c1c30e00fa2d24c23fc25bce91a0a3dd58150cf3ebd"
     }
   ],
   "links": [
@@ -18,5 +23,11 @@
       "title": "MK sēdes protokollēmuma projekts"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2943 (IP) Tiesību akta nosaukums Par Ministru kabineta piekrišanu balsojumam Eiropas Stabilitātes mehānisma Valdes sēdē Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00)",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2943 (IP) Tiesību akta nosaukums Par Ministru kabineta piekrišanu balsojumam Eiropas Stabilitātes mehānisma Valdes sēdē Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts"
+  ]
 }
