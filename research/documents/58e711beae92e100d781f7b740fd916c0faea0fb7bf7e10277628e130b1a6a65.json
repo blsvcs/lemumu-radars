@@ -1,7 +1,7 @@
 {
   "url": "https://tapportals.mk.gov.lv/annotation/1b5875b2-c3d9-4e91-a6ca-6ec636fb7d4f/download/c1f42566-acfe-4e80-bc43-58c4d4443bb8",
   "title": "VManotp5_NMPD(2).xlsx",
-  "checked": "2026-12-08T16:49:12.579907+00:00",
+  "checked": "2026-12-09T02:42:33.353507+00:00",
   "status": "read",
   "text": "xl/worksheets/sheet1.xml | D1: 5.pielikums\nxl/worksheets/sheet1.xml | A2: NMPD izpildītie izsaukumi pie Ukrainas civiliedzīvotājiem  laika posmā no\n01.07.2026-30.09.2026\nxl/worksheets/sheet1.xml | B4: Izpildīto izsaukumu skaits kopā | C4:  Izsaukuma cena 198.93 euro, stājās spēkā no 2024. gada 1. oktobra aktualizētais Neatliekamās medicīniskās palīdzības dienesta (NMPD) maksas pakalpojumu cenrādis, kas apstiprināts ar 2024. gada 16. jūlija Ministru kabineta noteikumiem Nr.466 „Neatliekamās medicīniskās palīdzības dienesta maksas pakalpojumu cenrādis”.  | D4: Izdevumi kopā, euro, atbilstoši izsaukumu skaitam\nxl/worksheets/sheet1.xml | A5: Jūlijs | B5: 122 | C5: 198.93 | D5: 24269.46 [formula: B5*C5]\nxl/worksheets/sheet1.xml | A6: Augusts | B6: 116 | C6: 198.93 | D6: 23075.88 [formula: ]\nxl/worksheets/sheet1.xml | A7: Septembris | B7: 131 | C7: 198.93 | D7: 26059.83 [formula: ]\nxl/worksheets/sheet1.xml | A8: Oktobris | C8: 198.93 | D8: 0 [formula: ]\nxl/worksheets/sheet1.xml | A9: Novembris | C9: 198.93 | D9: 0 [formula: ]\nxl/worksheets/sheet1.xml | A10: Decembris | C10: 198.93 | D10: 0 [formula: ]\nxl/worksheets/sheet1.xml | A11: Kopā: | B11: 369 [formula: SUM(B5:B10)] | C11: x | D11: 73405.17 [formula: SUM(D5:D10)]",
   "hash": "efff2b2c6efab56faee3d875fb99078876b6622e9889c300521f1948f64e2593",
