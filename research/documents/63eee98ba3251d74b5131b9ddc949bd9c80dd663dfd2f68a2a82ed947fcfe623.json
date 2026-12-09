@@ -1,38 +1,49 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/23bff685-bf3c-4e34-b382-97d73b5b0920",
   "title": "26-TA-2904 TAP ieraksts",
-  "checked": "2026-12-09T02:39:52.242682+00:00",
+  "checked": "2026-12-09T16:42:06.876679+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2904 Tiesību akta nosaukums Grozījums Ministru kabineta 2014. gada 17. marta rīkojumā Nr. 115 \"Par Latvijas pārstāvju iecelšanu Eiropas Stabilitātes mehānisma Valdē\" Tiesību akta veids Rīkojuma (grozījumu) projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Vispārpieejams Sagatavotājs Rasa Salatkova (FM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma (grozījumu) projekts Rīkojuma konsolidētā versija Saskaņojumi TM - 24.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.11.2026. 26.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
-  "hash": "219854f63fe6453a882a4cb2844e505ba6b9d533db03526a67d10724225e391b",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2904 Tiesību akta nosaukums Grozījums Ministru kabineta 2014. gada 17. marta rīkojumā Nr. 115 \"Par Latvijas pārstāvju iecelšanu Eiropas Stabilitātes mehānisma Valdē\" Tiesību akta veids Rīkojuma (grozījumu) projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Vispārpieejams Sagatavotājs Rasa Salatkova (FM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Rīkojums (konsolidētā versija) Saskaņojumi TM - 24.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.11.2026. 26.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+  "hash": "2399900ec1e9b9013f4c4999b3dd4936d055bd54b4ff2f22f60aec62123ff272",
   "history": [
     {
       "at": "2026-12-08T16:46:14.903102+00:00",
       "previousHash": "555b14b4647f7b98cc1dd8557fae0789243e7ef394dfb95c005a8fb96e29a547",
       "hash": "219854f63fe6453a882a4cb2844e505ba6b9d533db03526a67d10724225e391b"
+    },
+    {
+      "at": "2026-12-09T16:42:06.876679+00:00",
+      "previousHash": "219854f63fe6453a882a4cb2844e505ba6b9d533db03526a67d10724225e391b",
+      "hash": "2399900ec1e9b9013f4c4999b3dd4936d055bd54b4ff2f22f60aec62123ff272"
     }
   ],
   "links": [
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/242474a0-b7b7-4357-be18-ef51096a9233",
-      "title": "Anotācija (ex-ante)"
-    },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e94e1409-ba3b-4b1b-b2ce-999e06545009/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/567e3f29-47e2-4c5d-9ea4-e0d8e1bdf740/preview",
-      "title": "Rīkojuma (grozījumu) projekts"
+      "title": "Rīkojums"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/annotation/242474a0-b7b7-4357-be18-ef51096a9233",
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/3341e849-52dc-45f4-a686-7a2dc395c302/preview",
-      "title": "Rīkojuma konsolidētā versija"
+      "title": "Rīkojums (konsolidētā versija)"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/7a94584f-9464-480b-8448-4087231ce005",
       "title": "TM - 24.11.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2904 Tiesību akta nosaukums Grozījums Ministru kabineta 2014. gada 17. marta rīkojumā Nr. 115 \"Par Latvijas pārstāvju iecelšanu Eiropas Stabilitātes mehānisma Valdē\" Tiesību akta veids Rīkojuma (grozījumu) projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Vispārpieejams Sagatavotājs Rasa Salatkova (FM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma (grozījumu) projekts Rīkojuma konsolidētā versija Saskaņojumi TM - 24.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.11.2026. 26.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2904 Tiesību akta nosaukums Grozījums Ministru kabineta 2014. gada 17. marta rīkojumā Nr. 115 \"Par Latvijas pārstāvju iecelšanu Eiropas Stabilitātes mehānisma Valdē\" Tiesību akta veids Rīkojuma (grozījumu) projekts Atbildīgā ministrija Finanšu ministrija Politikas jomas Budžeta un finanšu politika Pieejamības statuss Vispārpieejams Sagatavotājs Rasa Salatkova (FM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Rīkojums (konsolidētā versija) Saskaņojumi TM - 24.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 23.11.2026. 26.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts"
+  ]
 }

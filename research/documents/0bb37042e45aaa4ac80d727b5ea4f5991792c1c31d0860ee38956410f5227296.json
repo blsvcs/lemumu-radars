@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/feb6eff1-76b3-4845-b5ac-bf89dc4f8b9a",
   "title": "26-TA-2898 (IP) TAP ieraksts",
-  "checked": "2026-12-09T02:40:16.494989+00:00",
+  "checked": "2026-12-09T16:42:34.362238+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2898 (IP) Tiesību akta nosaukums Par atļauju nacionālajai drošībai nozīmīgas komercsabiedrības uzņēmuma pārejai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
-  "hash": "748b8cdca5f8d89fc2a6660eba929908a7469755166e6e4cd97879b77f8e4d36",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2898 (IP) Tiesību akta nosaukums Par atļauju nacionālajai drošībai nozīmīgas komercsabiedrības uzņēmuma pārejai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+  "hash": "e10e360f0ecb7d21d732afa257e852c5a8d3199fab8b9d7193eb633d384242b2",
   "history": [
     {
       "at": "2026-12-07T15:19:40.628120+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-08T16:46:42.185787+00:00",
       "previousHash": "094ad79b3a4a68759440b4ab9f17c173794484b9d3555a02eda19ee2379c830c",
       "hash": "748b8cdca5f8d89fc2a6660eba929908a7469755166e6e4cd97879b77f8e4d36"
+    },
+    {
+      "at": "2026-12-09T16:42:34.362238+00:00",
+      "previousHash": "748b8cdca5f8d89fc2a6660eba929908a7469755166e6e4cd97879b77f8e4d36",
+      "hash": "e10e360f0ecb7d21d732afa257e852c5a8d3199fab8b9d7193eb633d384242b2"
     }
   ],
   "links": [
@@ -23,5 +28,11 @@
       "title": "MK sēdes protokollēmuma projekts"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2898 (IP) Tiesību akta nosaukums Par atļauju nacionālajai drošībai nozīmīgas komercsabiedrības uzņēmuma pārejai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2898 (IP) Tiesību akta nosaukums Par atļauju nacionālajai drošībai nozīmīgas komercsabiedrības uzņēmuma pārejai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Ekonomikas ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts"
+  ]
 }

@@ -1,23 +1,29 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/a0e8f44a-95ca-4e53-b080-43fb27173805",
   "title": "26-TA-2853 TAP ieraksts",
-  "checked": "2026-12-09T02:39:57.173815+00:00",
+  "checked": "2026-12-09T16:42:12.599683+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2853 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Enerģētika Pieejamības statuss Vispārpieejams Sagatavotājs Karina Zvirbule (KEM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi EM - 30.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
-  "hash": "7f96b6a638d6abb2878fa638171bec033dc92e1e289fb95d6734672214f35a1f",
-  "history": [],
-  "links": [
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2853 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Enerģētika Pieejamības statuss Vispārpieejams Sagatavotājs Karina Zvirbule (KEM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi EM - 30.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+  "hash": "e5926928927f326af1d3be71b89036f3689a8844b64c4e1d68921ed9743a4d32",
+  "history": [
     {
-      "url": "https://tapportals.mk.gov.lv/annotation/f884ad56-5079-4b35-a83e-18fceea4037a",
-      "title": "Anotācija (ex-ante)"
-    },
+      "at": "2026-12-09T16:42:12.599683+00:00",
+      "previousHash": "7f96b6a638d6abb2878fa638171bec033dc92e1e289fb95d6734672214f35a1f",
+      "hash": "e5926928927f326af1d3be71b89036f3689a8844b64c4e1d68921ed9743a4d32"
+    }
+  ],
+  "links": [
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4c3dd288-4816-45cf-b65c-0637d23829a2/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
+      "url": "https://tapportals.mk.gov.lv/annotation/f884ad56-5079-4b35-a83e-18fceea4037a",
+      "title": "Anotācija"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f0cfddcd-e147-4323-9884-613e25687be6/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/766ec868-69e7-4dfe-996b-fea410a8e145/download",
@@ -32,5 +38,11 @@
       "title": "FM - 01.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2853 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Enerģētika Pieejamības statuss Vispārpieejams Sagatavotājs Karina Zvirbule (KEM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi EM - 30.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2853 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Enerģētika Pieejamības statuss Vispārpieejams Sagatavotājs Karina Zvirbule (KEM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi EM - 30.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts"
+  ]
 }

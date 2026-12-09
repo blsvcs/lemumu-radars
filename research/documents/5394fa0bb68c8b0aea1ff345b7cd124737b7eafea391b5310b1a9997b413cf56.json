@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/8efdcf10-ff7b-48ab-94c2-6de44af00c11",
   "title": "26-TA-767 TAP ieraksts",
-  "checked": "2026-12-09T02:41:45.235394+00:00",
+  "checked": "2026-12-09T16:44:11.101960+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-767 Tiesību akta nosaukums Par taisnīgu, caurspīdīgu un motivējošu atlīdzības sistēmu valsts pārvaldē Uzdevumi 25-UZ-833 Tiesību akta veids Ministru Kabineta vēstules projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts MK vēstules projekts Izziņa Saskaņojumi FM - 07.04.2026. TM - 08.04.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 01.04.2026. 08.04.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts Nr.66/100.§",
-  "hash": "56598fa1543ec3e626c20711e1af1a76b1faeb8329fda5125eef4be1aa9d0e44",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-767 Tiesību akta nosaukums Par taisnīgu, caurspīdīgu un motivējošu atlīdzības sistēmu valsts pārvaldē Uzdevumi 25-UZ-833 Tiesību akta veids Ministru Kabineta vēstules projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts MK vēstule Izziņa Saskaņojumi FM - 07.04.2026. TM - 08.04.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 01.04.2026. 08.04.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts Nr.66/100.§",
+  "hash": "ee780030eb7e0772df0baa50642efa9e90d5c7051f829b2efce7c7d66f08fc5e",
   "history": [
     {
       "at": "2026-12-02T09:07:33.203671+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-08T16:48:18.098061+00:00",
       "previousHash": "5d6017904d20e1d9d0faf173b9b185eb2df4eea3b5bb6498ed403469159eaf10",
       "hash": "56598fa1543ec3e626c20711e1af1a76b1faeb8329fda5125eef4be1aa9d0e44"
+    },
+    {
+      "at": "2026-12-09T16:44:11.101960+00:00",
+      "previousHash": "56598fa1543ec3e626c20711e1af1a76b1faeb8329fda5125eef4be1aa9d0e44",
+      "hash": "ee780030eb7e0772df0baa50642efa9e90d5c7051f829b2efce7c7d66f08fc5e"
     }
   ],
   "links": [
@@ -24,7 +29,7 @@
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/613a3980-a97e-4580-b507-1ff34c1fb59a/preview",
-      "title": "MK vēstules projekts"
+      "title": "MK vēstule"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/c3a7f4e9-f0dd-4df6-b4a7-0e5cff983224/download",
@@ -43,5 +48,11 @@
       "title": "Nr.66/100.§"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-767 Tiesību akta nosaukums Par taisnīgu, caurspīdīgu un motivējošu atlīdzības sistēmu valsts pārvaldē Uzdevumi 25-UZ-833 Tiesību akta veids Ministru Kabineta vēstules projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts MK vēstules projekts Izziņa Saskaņojumi FM - 07.04.2026. TM - 08.04.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 01.04.2026. 08.04.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts Nr.66/100.§",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-767 Tiesību akta nosaukums Par taisnīgu, caurspīdīgu un motivējošu atlīdzības sistēmu valsts pārvaldē Uzdevumi 25-UZ-833 Tiesību akta veids Ministru Kabineta vēstules projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts MK vēstule Izziņa Saskaņojumi FM - 07.04.2026. TM - 08.04.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 01.04.2026. 08.04.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 01.12.2026. 12:00 Ministru kabineta 01.12.2026. sēde Pieņemts Nr.66/100.§"
+  ]
 }

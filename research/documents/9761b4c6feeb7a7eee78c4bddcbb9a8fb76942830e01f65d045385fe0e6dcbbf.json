@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/3fe49029-fdaa-4324-93df-719f841f9633",
   "title": "26-TA-2612 (IP) TAP ieraksts",
-  "checked": "2026-12-09T02:40:16.299223+00:00",
+  "checked": "2026-12-09T16:42:33.389348+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2612 (IP) Tiesību akta nosaukums Par ietekmes uz vidi novērtējuma procedūras nepiemērošanu paredzētajām darbībām – pilna cikla artilērijas un sprāgtsvielu ražotnes izveidošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Valsts ārējā drošība; Vides aizsardzība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
-  "hash": "8cd54b9130a7c71cd58b564bcc5d2a82498482ccb8d4fa976fcb3f759eec16a0",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2612 (IP) Tiesību akta nosaukums Par ietekmes uz vidi novērtējuma procedūras nepiemērošanu paredzētajām darbībām – pilna cikla artilērijas un sprāgtsvielu ražotnes izveidošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Valsts ārējā drošība; Vides aizsardzība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+  "hash": "033fc46fd28960e02e01ca8231f9ce24a3e6d902f1d2751101b4b311761711a5",
   "history": [
     {
       "at": "2026-12-04T17:03:00.420884+00:00",
@@ -20,6 +20,11 @@
       "at": "2026-12-08T16:46:41.500801+00:00",
       "previousHash": "a4fcab587fffb18792d2b32043062a0dc69714a8aaf19a09bdf48f41bc3b862f",
       "hash": "8cd54b9130a7c71cd58b564bcc5d2a82498482ccb8d4fa976fcb3f759eec16a0"
+    },
+    {
+      "at": "2026-12-09T16:42:33.389348+00:00",
+      "previousHash": "8cd54b9130a7c71cd58b564bcc5d2a82498482ccb8d4fa976fcb3f759eec16a0",
+      "hash": "033fc46fd28960e02e01ca8231f9ce24a3e6d902f1d2751101b4b311761711a5"
     }
   ],
   "links": [
@@ -28,5 +33,11 @@
       "title": "MK sēdes protokollēmuma projekts"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2612 (IP) Tiesību akta nosaukums Par ietekmes uz vidi novērtējuma procedūras nepiemērošanu paredzētajām darbībām – pilna cikla artilērijas un sprāgtsvielu ražotnes izveidošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Valsts ārējā drošība; Vides aizsardzība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 13:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2612 (IP) Tiesību akta nosaukums Par ietekmes uz vidi novērtējuma procedūras nepiemērošanu paredzētajām darbībām – pilna cikla artilērijas un sprāgtsvielu ražotnes izveidošanai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Klimata un enerģētikas ministrija Politikas jomas Valsts ārējā drošība; Vides aizsardzība Pieejamības statuss Ierobežotas pieejamības Dokumenti MK sēdes protokollēmuma projekts Saskaņojumi - Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 08.12.2026. 14:00 Ministru kabineta 08.12.2026. sēde (sēdes sākums plkst.13.00) Pieņemts"
+  ]
 }
