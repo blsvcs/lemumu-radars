@@ -1,23 +1,29 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/25888043-e198-44eb-9e82-6a2565c2d76f",
   "title": "26-TA-2822 TAP ieraksts",
-  "checked": "2026-12-14T22:38:32.870940+00:00",
+  "checked": "2026-12-15T16:53:05.138344+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2822 Tiesību akta nosaukums Par Ministru kabineta apbalvojuma piešķiršanu par sasniegumiem starptautiskajās mācību priekšmetu olimpiādēs Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Izglītības un zinātnes ministrija Politikas jomas Izglītības un zinātnes politika Pieejamības statuss Vispārpieejams Sagatavotājs Ivars Zemļanskis (VIAA) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Saskaņojumi FM - 30.11.2026. LIZDA - 04.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 11.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 14:00 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.14.00)",
-  "hash": "5ae1c72c71dfb93812810b0ecc1255c755cec330c6ae61e953c711266edf33bc",
-  "history": [],
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2822 Tiesību akta nosaukums Par Ministru kabineta apbalvojuma piešķiršanu par sasniegumiem starptautiskajās mācību priekšmetu olimpiādēs Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Izglītības un zinātnes ministrija Politikas jomas Izglītības un zinātnes politika Pieejamības statuss Vispārpieejams Sagatavotājs Ivars Zemļanskis (VIAA) Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Saskaņojumi FM - 30.11.2026. LIZDA - 04.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 11.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 14:00 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.14.30) Pieņemts",
+  "hash": "1c56806cd78ca7cc22baae4d249732bb8ff1564405653654717cc493b2d00827",
+  "history": [
+    {
+      "at": "2026-12-15T16:53:05.138344+00:00",
+      "previousHash": "5ae1c72c71dfb93812810b0ecc1255c755cec330c6ae61e953c711266edf33bc",
+      "hash": "1c56806cd78ca7cc22baae4d249732bb8ff1564405653654717cc493b2d00827"
+    }
+  ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/annotation/250432e2-a520-49c9-8975-bb44be5f0f3d",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/304ca9c8-7577-4263-b5c3-6565f221c7af/preview",
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/7fa6748a-c3b8-4040-a061-1168f9f4ceb8/preview",
       "title": "MK sēdes protokollēmuma projekts"
-    },
-    {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/a7d0cb4d-dc71-4700-a1f3-927f29c6c940/preview",
-      "title": "Rīkojuma projekts"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/fa1f6755-6e21-4655-b6c5-321389ba2c7e",
@@ -28,5 +34,11 @@
       "title": "LIZDA - 04.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2822 Tiesību akta nosaukums Par Ministru kabineta apbalvojuma piešķiršanu par sasniegumiem starptautiskajās mācību priekšmetu olimpiādēs Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Izglītības un zinātnes ministrija Politikas jomas Izglītības un zinātnes politika Pieejamības statuss",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2822 Tiesību akta nosaukums Par Ministru kabineta apbalvojuma piešķiršanu par sasniegumiem starptautiskajās mācību priekšmetu olimpiādēs Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Izglītības un zinātnes ministrija Politikas jomas Izglītības un zinātnes politika Pieejamības statuss Vispārpieejams Sagatavotājs Ivars Zemļanskis (VIAA) Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Saskaņojumi FM - 30.11.2026. LIZDA - 04.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.11.2026. 11.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 14:00 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.14.30) Pieņemts"
+  ]
 }
