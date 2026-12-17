@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/050140c7-693e-4a31-8454-4fc7b17ad804",
   "title": "26-TA-3027 TAP ieraksts",
-  "checked": "2026-12-17T01:02:46.782191+00:00",
+  "checked": "2026-12-17T07:22:34.268549+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3027 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora \"74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums\" programmas 18.00.00 \"Finansējums valsts drošības stiprināšanas pasākumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Korupcijas novēršanas un apkarošanas birojs Politikas jomas Korupcijas novēršanas un apkarošanas politika Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Stepiņa (KNAB) Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 08.12.2026. FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 18.12.2026. 08.12.2026. 22.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts",
-  "hash": "e3e16c55386f3238d01b8b4bb02eaecb275472faf147f2c4e3ebe5837a25a27a",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3027 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora \"74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums\" programmas 18.00.00 \"Finansējums valsts drošības stiprināšanas pasākumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Korupcijas novēršanas un apkarošanas birojs Politikas jomas Korupcijas novēršanas un apkarošanas politika Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Stepiņa (KNAB) Publikācijas datums vestnesis.lv 17.12.2026. Publikācijas nr. vestnesis.lv 2026/243.39 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/243.39 Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 08.12.2026. FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 18.12.2026. 08.12.2026. 22.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts",
+  "hash": "dd0ce681d3ffbf2c3182e1e46a860efb91abd57f2838982036b2415185492a44",
   "history": [
     {
       "at": "2026-12-15T16:53:53.970898+00:00",
@@ -20,6 +20,11 @@
       "at": "2026-12-16T19:02:47.967799+00:00",
       "previousHash": "84dee967b116a1554185d81ace0764a85b48ce1cb96b6649ffcdb528885eb519",
       "hash": "e3e16c55386f3238d01b8b4bb02eaecb275472faf147f2c4e3ebe5837a25a27a"
+    },
+    {
+      "at": "2026-12-17T07:22:34.268549+00:00",
+      "previousHash": "e3e16c55386f3238d01b8b4bb02eaecb275472faf147f2c4e3ebe5837a25a27a",
+      "hash": "dd0ce681d3ffbf2c3182e1e46a860efb91abd57f2838982036b2415185492a44"
     }
   ],
   "links": [
@@ -48,5 +53,11 @@
       "title": "FM - 10.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3027 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora \"74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums\" programmas 18.00.00 \"Finansējums valsts drošības stiprināšanas pasākumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Korupcijas novēršanas un apkarošanas birojs Politikas jomas Korupcijas novēršanas un apkarošanas politika Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Stepiņa (KNAB) Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 08.12.2026. FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 18.12.2026. 08.12.2026. 22.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.20",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3027 Tiesību akta nosaukums Par apropriācijas pārdali no budžeta resora \"74. Gadskārtējā valsts budžeta izpildes procesā pārdalāmais finansējums\" programmas 18.00.00 \"Finansējums valsts drošības stiprināšanas pasākumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Korupcijas novēršanas un apkarošanas birojs Politikas jomas Korupcijas novēršanas un apkarošanas politika Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Stepiņa (KNAB) Publikācijas datums vestnesis.lv 17.12.2026. Publikācijas nr. vestnesis.lv 2026/243.39 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/243.39 Dokumenti Anotācija Rīkojums MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 08.12.2026. FM - 10."
+  ]
 }

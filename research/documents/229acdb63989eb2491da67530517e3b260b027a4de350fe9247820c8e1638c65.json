@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/8d9bc3ce-4357-4a80-9827-ef3fa2d55de1",
   "title": "26-TA-3021 TAP ieraksts",
-  "checked": "2026-12-17T01:02:25.274769+00:00",
+  "checked": "2026-12-17T07:22:12.263434+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3021 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Izziņa Saskaņojumi FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 07.12.2026. 10.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts",
-  "hash": "e4f7775f97e26bf2d7b4071c430eb1bcf957006d9043cd60f25a3573f3fd8ccb",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3021 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Publikācijas datums vestnesis.lv 17.12.2026. Publikācijas nr. vestnesis.lv 2026/243.33 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/243.33 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 07.12.2026. 10.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts",
+  "hash": "086d0b2820f30e64f5e9d63c1c9588bc9c6909bd8b2ff7e69cb3873094dfb039",
   "history": [
     {
       "at": "2026-12-15T16:53:32.522505+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-16T08:12:04.158440+00:00",
       "previousHash": "2cc7c8f043104deedec952f6b40d5dbb0966df916e2e21281a78f6242ed36200",
       "hash": "e4f7775f97e26bf2d7b4071c430eb1bcf957006d9043cd60f25a3573f3fd8ccb"
+    },
+    {
+      "at": "2026-12-17T07:22:12.263434+00:00",
+      "previousHash": "e4f7775f97e26bf2d7b4071c430eb1bcf957006d9043cd60f25a3573f3fd8ccb",
+      "hash": "086d0b2820f30e64f5e9d63c1c9588bc9c6909bd8b2ff7e69cb3873094dfb039"
     }
   ],
   "links": [
@@ -23,12 +28,12 @@
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4d04c550-b7cc-4733-ab62-c7f5ca8e6860/preview",
-      "title": "Rīkojums"
-    },
-    {
       "url": "https://tapportals.mk.gov.lv/annotation/ea4caba7-6b9b-4332-8b2f-a4078472856b",
       "title": "Anotācija"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4d04c550-b7cc-4733-ab62-c7f5ca8e6860/preview",
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/a6ae3eb6-b250-4731-9633-fa5a65dfc24e/download",
@@ -39,5 +44,11 @@
       "title": "FM - 10.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3021 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Izziņa Saskaņojumi FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 07.12.2026. 10.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3021 Tiesību akta nosaukums Par apropriācijas pārdali Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Finanšu vadība Pieejamības statuss Vispārpieejams Sagatavotājs Ivita Šņore (VM) Publikācijas datums vestnesis.lv 17.12.2026. Publikācijas nr. vestnesis.lv 2026/243.33 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/243.33 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 10.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 07.12.2026. 10.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 15.12.2026. 15:20 Ministru kabineta 15.12.2026. sēde (sēdes sākums plkst.15.20) Pieņemts"
+  ]
 }
