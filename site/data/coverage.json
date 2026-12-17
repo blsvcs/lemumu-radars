@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T14:25:20.499338+00:00",
+  "checked": "2026-12-17T19:44:29.983621+00:00",
   "note": "Dokumentu iegūšana nav analīze. Nepabeigtiem jautājumiem nav piešķirti punkti. Vienu projektu vairākās sēdēs uzskaita atsevišķi.",
   "counts": {
     "pending": 954,
@@ -9,8 +9,8 @@
   "total": 1001,
   "uniqueProjects": 955,
   "documents": {
-    "attempted": 3720,
-    "readable": 3705,
+    "attempted": 3728,
+    "readable": 3713,
     "failed": 15
   },
   "items": [
@@ -491,9 +491,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/aecd42ad-20e9-42e2-903e-21bc30c6b56d",
       "status": "pending",
-      "agendaFingerprint": "5c2dfca46c33cf0dfb2ba6d2a74c810398368ce925eb75ae0abdf85cd5cd6823",
-      "documentCount": 18,
-      "readableDocuments": 18,
+      "agendaFingerprint": "ba940bc37478154c20465bdc75523ab2f1239439b9ea702ee81791c3a58b251f",
+      "documentCount": 20,
+      "readableDocuments": 20,
       "unreadUrls": [],
       "reasons": []
     },
@@ -575,9 +575,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/2ff9184a-ea56-4263-977c-08af06d7fdd8",
       "status": "pending",
-      "agendaFingerprint": "7042e66c4dbccae013c1b704e6464ab8a6e0ccb664097a5f915763f125560099",
-      "documentCount": 16,
-      "readableDocuments": 16,
+      "agendaFingerprint": "609387c75127768d8600ae33d7c15ffe806cdeb6f17d3a08e3098fd5386ebf3a",
+      "documentCount": 22,
+      "readableDocuments": 22,
       "unreadUrls": [],
       "reasons": []
     },
