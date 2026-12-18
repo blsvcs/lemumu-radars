@@ -1,17 +1,17 @@
 {
-  "checked": "2026-12-18T12:41:06.599915+00:00",
+  "checked": "2026-12-18T18:05:55.712075+00:00",
   "note": "Dokumentu iegūšana nav analīze. Nepabeigtiem jautājumiem nav piešķirti punkti. Vienu projektu vairākās sēdēs uzskaita atsevišķi.",
   "counts": {
-    "pending": 954,
+    "pending": 958,
     "blocked": 26,
     "needs_recheck": 21
   },
-  "total": 1001,
-  "uniqueProjects": 955,
+  "total": 1005,
+  "uniqueProjects": 959,
   "documents": {
-    "attempted": 3725,
-    "readable": 3707,
-    "failed": 18
+    "attempted": 3795,
+    "readable": 3779,
+    "failed": 16
   },
   "items": [
     {
@@ -638,6 +638,66 @@
       "reasons": []
     },
     {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2989",
+      "id": "26-TA-2989",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Grozījums Ministru kabineta 2022. gada 20. septembra noteikumos Nr. 582 \"Eiropas Savienības Atveseļošanas un noturības mehānisma plāna 3.1. reformu un investīciju virziena \"Reģionālā politika\" 3.1.2.1.i. investīcijas \"Publisko pakalpojumu un nodarbinātības pieejamības veicināšanas pasākumi cilvēkiem ar funkcionāliem traucējumiem\" pirmās kārtas \"Valsts un pašvaldību ēku vides pieejamības nodrošināšanas pasākumi\" īstenošanas noteikumi\"\" [4 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/bed96ca2-2b83-4b15-ae9a-1372c20d7196",
+      "status": "pending",
+      "agendaFingerprint": "ca2aa41c6e2e01d3a2146f4803741fa769e03164284a57c8904a02dff532f3b9",
+      "documentCount": 15,
+      "readableDocuments": 15,
+      "unreadUrls": [],
+      "reasons": []
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3000",
+      "id": "26-TA-3000",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Grozījums Ministru kabineta 2023. gada 5. septembra noteikumos Nr. 512 \"Eiropas Savienības Atveseļošanas un noturības mehānisma plāna 3.1. reformu un investīciju virziena \"Reģionālā politika\" 3.1.2.1.i. investīcijas \"Publisko pakalpojumu un nodarbinātības pieejamības veicināšanas pasākumi cilvēkiem ar funkcionāliem traucējumiem\" otrās kārtas \"Atbalsta pasākumi cilvēkiem ar invaliditāti mājokļu vides pieejamības nodrošināšanai\" īstenošanas noteikumi\"\" [4 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/c81e481e-8bb3-48ac-827a-c151df7028d8",
+      "status": "pending",
+      "agendaFingerprint": "0d803893faaf93b2fa0bc82f6bccdf2a894db45220cfc7db507ec433bf02838f",
+      "documentCount": 18,
+      "readableDocuments": 18,
+      "unreadUrls": [],
+      "reasons": []
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3070",
+      "id": "26-TA-3070",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Grozījums Ministru kabineta 2024. gada 28. maija noteikumos Nr. 312 \"Eiropas Savienības Atveseļošanas un noturības mehānisma plāna 3.1. reformu un investīciju virziena \"Reģionālā politika\" 3.1.2. reformas \"Sociālo un nodarbinātības pakalpojumu pieejamība minimālo ienākumu reformas atbalstam\" 3.1.2.4.i. investīcijas \"Sociālās un profesionālās rehabilitācijas pakalpojumu sinerģiska attīstība cilvēku ar funkcionāliem traucējumiem drošumspējas veicināšanai\" īstenošanas un uzraudzības noteikumi\"\" [4 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/3ee5cef6-d017-4070-b34d-49b7c152e354",
+      "status": "pending",
+      "agendaFingerprint": "9aaaa07ce382be35db08b047a6aece3776f4146512ccce210f340c7959a6b9bd",
+      "documentCount": 14,
+      "readableDocuments": 14,
+      "unreadUrls": [],
+      "reasons": []
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3014",
+      "id": "26-TA-3014",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Grozījumi Ministru kabineta 2014. gada 25. marta noteikumos Nr. 166 \"Noteikumi par Lauku atbalsta dienesta informācijas sistēmu sezonas laukstrādnieku ienākuma nodokļa piemērošanas nodrošināšanai\"\" [4 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/e565299b-2c95-4b64-a184-860cba50e2c4",
+      "status": "pending",
+      "agendaFingerprint": "4ab71aaacabc83a0059f98299019d72215101dc9e99ca511f66f4277bcc64119",
+      "documentCount": 20,
+      "readableDocuments": 19,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/attachments/legal_acts/reviews/additional_documents/30d5bb11-dbca-4b8d-b4cf-bac17385ad17/download"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
+    },
+    {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-85",
       "id": "26-TA-85",
       "title": "Likumprojekts \"Grozījumi Uzņēmumu ienākuma nodokļa likumā\" [2 dokumenti]",
@@ -1232,17 +1292,11 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/8e7ccea1-30c2-49ee-94c5-2266e02afcea",
       "status": "pending",
-      "agendaFingerprint": "649e4d7edae239f34ae5d76eb018c52ba5b1edf9780a9607355f7d1d3fe94fb2",
-      "documentCount": 26,
-      "readableDocuments": 23,
-      "unreadUrls": [
-        "https://tapportals.mk.gov.lv/reviews/resolutions/c684d428-be23-4733-ba45-bf2fb5b31692",
-        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/52a7279d-affa-40cd-89ac-65eb882414cb/preview",
-        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/eb08df6e-7280-4c6d-86a8-b42ba0e914d6/preview"
-      ],
-      "reasons": [
-        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
-      ]
+      "agendaFingerprint": "1ce02d4416de1e7bf248d63e624d8142a1791fd6987070c8c87e64ad8f380e8e",
+      "documentCount": 29,
+      "readableDocuments": 29,
+      "unreadUrls": [],
+      "reasons": []
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-1344",
