@@ -1,17 +1,17 @@
 {
-  "checked": "2026-12-21T15:11:21.002157+00:00",
+  "checked": "2026-12-21T22:37:58.331926+00:00",
   "note": "Dokumentu iegūšana nav analīze. Nepabeigtiem jautājumiem nav piešķirti punkti. Vienu projektu vairākās sēdēs uzskaita atsevišķi.",
   "counts": {
-    "pending": 980,
+    "pending": 985,
     "blocked": 26,
     "needs_recheck": 21
   },
-  "total": 1027,
-  "uniqueProjects": 981,
+  "total": 1032,
+  "uniqueProjects": 986,
   "documents": {
-    "attempted": 4491,
-    "readable": 4466,
-    "failed": 25
+    "attempted": 4617,
+    "readable": 4590,
+    "failed": 27
   },
   "items": [
     {
@@ -24,9 +24,13 @@
       "status": "pending",
       "agendaFingerprint": "dbf12c6d1f2aec3ce0cf5e7ef2f565c199aad7693c177a43a02f81e598e92a67",
       "documentCount": 12,
-      "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 11,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d507c242-2cbe-4be0-82f5-d973b03e1ffc/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2487",
@@ -38,9 +42,13 @@
       "status": "pending",
       "agendaFingerprint": "a2d51788521b00a40787a6428fc4928785b37d1eb74da062a47176ceb61f70bc",
       "documentCount": 12,
-      "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 11,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ef9c6fad-6b2a-4901-b5dd-4d95d9154713/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-1843",
@@ -108,9 +116,13 @@
       "status": "pending",
       "agendaFingerprint": "cb1bd82676394fdef03dab21533733b08d2006510b763fc33864786b18ee5785",
       "documentCount": 18,
-      "readableDocuments": 18,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 17,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e0b79126-36c4-4cde-9bbf-d904ac8123c1/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2769",
@@ -122,9 +134,13 @@
       "status": "pending",
       "agendaFingerprint": "801fdf24785e14583b70ce0091d48e86e0bb9b71e3b86cb3b3d967baebea0120",
       "documentCount": 47,
-      "readableDocuments": 47,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 46,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bb1f1dee-eafa-42b1-8647-9fd9e1fa1d30/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#24-TA-27",
@@ -154,9 +170,13 @@
       "status": "pending",
       "agendaFingerprint": "7b81fe242ba4c0a22385d07f20825458c608ef9f9e02ffb4a58d3a6e418e62ed",
       "documentCount": 31,
-      "readableDocuments": 31,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 30,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c8b369d5-267a-44cf-9ff6-0fc5151d51db/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#25-TA-2384",
@@ -182,12 +202,13 @@
       "status": "pending",
       "agendaFingerprint": "8cdad92cddcfe5580b683209b4f7d2ede8471b774b4eb1fae3c43032b3d72a27",
       "documentCount": 27,
-      "readableDocuments": 26,
+      "readableDocuments": 25,
       "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d7d51a41-212e-45cc-ab31-5463c33fb66e/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/fc03902f-7606-4fde-8e72-c7afe55fa9ba/preview.docx"
       ],
       "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -253,9 +274,13 @@
       "status": "pending",
       "agendaFingerprint": "646c71973450b2d8a3c5fb30b22ae18e7196371e18acfb2a8ae5cf1c75fc19d7",
       "documentCount": 35,
-      "readableDocuments": 35,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 34,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bb31357d-94fb-4082-bdb4-7187bd81d0e5/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2215",
@@ -309,16 +334,17 @@
       "status": "pending",
       "agendaFingerprint": "e1edee90729576bf2e9f4e8a7c63f8b2c01931e66f198f409ee73cdbd6484db9",
       "documentCount": 17,
-      "readableDocuments": 12,
+      "readableDocuments": 11,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/128cbfde-7472-44f7-96d9-3439d68972ae/download",
         "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/20c26938-652d-494e-9c11-1a217464af46/download",
         "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/23e344e4-291c-4aa4-ada5-81f0bebb6c19/download",
         "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/49028544-4c83-41b0-b0be-c02ebc8d522f/download",
-        "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/fb80fedc-a45b-43ce-83b4-a1dbdc11ab2e/download"
+        "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/fb80fedc-a45b-43ce-83b4-a1dbdc11ab2e/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c4a9ebf1-9ff6-4bc2-9d16-0f8146bbadc3/preview.docx"
       ],
       "reasons": [
-        "5 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "6 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -396,12 +422,26 @@
       "status": "pending",
       "agendaFingerprint": "dab1149630d68660b69f357d630e107c2e7c5a6a6faa9b0082520f8e0d3208ee",
       "documentCount": 35,
-      "readableDocuments": 34,
+      "readableDocuments": 20,
       "unreadUrls": [
-        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b90ada2b-5f01-474b-a73a-4e02c12ec1ff/preview.docx"
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0d900e2e-b825-4ea7-a72e-633a47a4c8c6/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0e117940-7722-4b15-9416-2991436ab5de/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1d437bd9-2762-47d5-b33c-b9daedf05d58/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/46ae5aa5-9bc3-4128-9d22-64a83626b194/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/658b9a7b-7fe6-41aa-87db-932df59a353e/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/975b65cb-4653-469a-9b07-8f5374811046/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/9f191e90-c489-47ad-90ce-70314cf1da18/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/a0ef61e4-d546-4c30-8478-4688d3cda568/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ad092236-6b3d-4fbc-9d56-90e21c666bd6/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b285f92a-2110-4017-bb32-33e434ce17e0/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b90ada2b-5f01-474b-a73a-4e02c12ec1ff/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b9f5ce0b-6727-4dd1-b99a-855374daa83c/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c43766e3-c7a3-4162-8de0-53d03fb38af3/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ca5eeb68-192f-46e2-b852-ac9087b8b88e/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/dbbfbf25-8d91-4d1b-8f4c-befafd4f3c81/download"
       ],
       "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "15 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -465,9 +505,14 @@
       "status": "pending",
       "agendaFingerprint": "30d9c181c9cbb142f82d45b70207d3e18b52dc080d6602c9e8b6fa78e922e8d4",
       "documentCount": 13,
-      "readableDocuments": 13,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 11,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/6f63ceb1-1a49-43fa-9dc8-5f894bb8a66e/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cc870df1-e8f3-4ea2-b64c-b3162690f23f/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-124",
@@ -491,9 +536,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0c4eadd0-9ca9-433f-ac28-f2dedcc0521b",
       "status": "pending",
-      "agendaFingerprint": "08102d66f56934883635ac5b17b62ba38c157ad42138e76df0278fb143f9ff28",
-      "documentCount": 22,
-      "readableDocuments": 22,
+      "agendaFingerprint": "d2da0f35b57155d4fb0387373b855e3bee8c734fdef05fb6d045b598e943624b",
+      "documentCount": 30,
+      "readableDocuments": 30,
       "unreadUrls": [],
       "reasons": []
     },
@@ -507,9 +552,13 @@
       "status": "pending",
       "agendaFingerprint": "be4d76be5866a30652545ffb39835ecaefaaa2880b42cae8d9a182a12b928c68",
       "documentCount": 17,
-      "readableDocuments": 17,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 16,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c95cdc4e-10f7-4487-a3f3-a51933a665bb/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2879",
@@ -577,9 +626,13 @@
       "status": "pending",
       "agendaFingerprint": "e9c28e1834fa50c8387db07de6af802659d9bb39d7d2bd727d1d358aed5d5aa9",
       "documentCount": 36,
-      "readableDocuments": 36,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 35,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ba167254-76fb-40d5-a387-8a9805c4ff1e/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#25-TA-723",
@@ -605,9 +658,13 @@
       "status": "pending",
       "agendaFingerprint": "609387c75127768d8600ae33d7c15ffe806cdeb6f17d3a08e3098fd5386ebf3a",
       "documentCount": 22,
-      "readableDocuments": 22,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 21,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/da9c9c9e-7320-4b82-b5c9-7bb3f65cb2d7/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-1699",
@@ -675,13 +732,15 @@
       "status": "pending",
       "agendaFingerprint": "a88fbb5018d8dbc56f6a32de07be4f64832b2d39c448b707719575a354a3d7b8",
       "documentCount": 20,
-      "readableDocuments": 18,
+      "readableDocuments": 16,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ac38132b-aeaa-4214-bd09-7a44aff972b9/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c0b7b3e3-2415-4013-9f6d-07fbb4815c58/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d1cf37e6-6d51-4d8b-92ff-75764117788a/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f1eee3d0-d4d3-4533-b675-928b278cd9cb/preview.docx"
       ],
       "reasons": [
-        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "4 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -692,9 +751,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/c81e481e-8bb3-48ac-827a-c151df7028d8",
       "status": "pending",
-      "agendaFingerprint": "0d803893faaf93b2fa0bc82f6bccdf2a894db45220cfc7db507ec433bf02838f",
-      "documentCount": 18,
-      "readableDocuments": 18,
+      "agendaFingerprint": "5160d4bbd84dce28b115eda1e8c072d1e82357d072c13cd5ccdeb39ca5ecc286",
+      "documentCount": 26,
+      "readableDocuments": 26,
       "unreadUrls": [],
       "reasons": []
     },
@@ -759,9 +818,13 @@
       "status": "pending",
       "agendaFingerprint": "8fd8e024caa335d1e0ab0d3a48033b25cbef369dc9d8dc4b90c07444ff71a587",
       "documentCount": 20,
-      "readableDocuments": 20,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 19,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/df358ea9-a835-4c6d-8abe-55ee57ab1079/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2913",
@@ -773,12 +836,13 @@
       "status": "pending",
       "agendaFingerprint": "59e7d70dc362f37d336ecf9e03c657c1faef0e3a2fcdb6067aa48261dff12057",
       "documentCount": 12,
-      "readableDocuments": 11,
+      "readableDocuments": 10,
       "unreadUrls": [
-        "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/2c261e20-05a7-458d-8bb6-86da1cda24d2/download"
+        "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/2c261e20-05a7-458d-8bb6-86da1cda24d2/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cdf8660c-667b-4cd1-aa50-cdd77ce34cf2/preview.docx"
       ],
       "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -791,7 +855,7 @@
       "status": "pending",
       "agendaFingerprint": "661006b4655c04eb91ccf11310d22bc3d50bbaf5ada17ed59a4a2db20a930c52",
       "documentCount": 26,
-      "readableDocuments": 19,
+      "readableDocuments": 18,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03.docx",
         "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/2ca99717-b24c-45ab-bf34-90fe4484696c",
@@ -799,10 +863,11 @@
         "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/36968d22-817a-4ebf-a738-84291ae737a7",
         "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/8bb000ff-272d-4e11-8249-1d7d2b858699",
         "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/cf0be285-41a7-4867-a00a-79e25459390c",
-        "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/e9b5fe8d-ab05-435e-8546-ab4d27eb7ea4"
+        "https://tapportals.mk.gov.lv/annotation/a646e299-2392-41b0-b54e-d25cc825cd03/download/e9b5fe8d-ab05-435e-8546-ab4d27eb7ea4",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c24e51ea-074c-4d74-8f01-05b0f7de802a/preview.docx"
       ],
       "reasons": [
-        "7 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "8 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -829,9 +894,13 @@
       "status": "pending",
       "agendaFingerprint": "a7d00275bc2ab7c5f661eeea99436156f7a1b7df00706098ec1f3dfa71231a53",
       "documentCount": 12,
-      "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 11,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c3394601-7c1b-494b-87be-7f852684e9c1/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#24-TA-2990",
@@ -869,14 +938,14 @@
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-85",
       "id": "26-TA-85",
-      "title": "Likumprojekts \"Grozījumi Uzņēmumu ienākuma nodokļa likumā\" [2 dokumenti]",
+      "title": "Likumprojekts \"Grozījumi Uzņēmumu ienākuma nodokļa likumā\" [3 dokumenti]",
       "meetingDate": "22.12.2026. 12:00",
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/16f3273e-75bf-42e9-a6cf-17a09afb2224",
       "status": "pending",
-      "agendaFingerprint": "06fd9b54bc4eaab6542b384287a9350db11c1581148883e4bfb06ddc1525eed3",
-      "documentCount": 42,
-      "readableDocuments": 42,
+      "agendaFingerprint": "bc2286fec595b4dabbd611107a66a04952b33cdad3553c8d053882bf6258aca1",
+      "documentCount": 45,
+      "readableDocuments": 45,
       "unreadUrls": [],
       "reasons": []
     },
@@ -888,9 +957,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/4bdf2539-f3ff-44dc-bcdc-2c4f2c39cfb1",
       "status": "pending",
-      "agendaFingerprint": "ebcf1efb297f72b9e76fde505f786df2e50d6a61dfb4f3bdec6ef06ff98bd72e",
-      "documentCount": 32,
-      "readableDocuments": 24,
+      "agendaFingerprint": "9322bc6fe97b6852663c209740563089cc3b142b6ff082e88d277d5ab509c2a8",
+      "documentCount": 33,
+      "readableDocuments": 25,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/047cfb9b-1aed-401d-a7d8-e3093a14c530/download",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/10a65128-197b-49e2-9515-bd3e0161fd44/download",
@@ -908,14 +977,14 @@
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-1314",
       "id": "26-TA-1314",
-      "title": "Noteikumu projekts \"Grozījumi Ministru kabineta 2012. gada 10. aprīļa noteikumos Nr. 263 \"Kadastra objekta reģistrācijas un kadastra datu aktualizācijas noteikumi\"\" [2 dokumenti]",
+      "title": "Noteikumu projekts \"Grozījumi Ministru kabineta 2012. gada 10. aprīļa noteikumos Nr. 263 \"Kadastra objekta reģistrācijas un kadastra datu aktualizācijas noteikumi\"\" [4 dokumenti]",
       "meetingDate": "22.12.2026. 12:00",
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/830cc96a-1124-4775-a8a3-afe3ec0d7a01",
       "status": "pending",
-      "agendaFingerprint": "cad50929dd6c6b01cba7b1b6e962a3cd5e6822365881ad6e3747f4c1c2158ffb",
-      "documentCount": 45,
-      "readableDocuments": 45,
+      "agendaFingerprint": "87a01f4e67ad9bafec4813106f8272148f48e97234f6dd7b9813bb0fd7bb58b2",
+      "documentCount": 52,
+      "readableDocuments": 52,
       "unreadUrls": [],
       "reasons": []
     },
@@ -927,11 +996,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0eb64249-ac61-4d92-b564-43bce9c6a164",
       "status": "pending",
-      "agendaFingerprint": "2f59f1f8d3bcc054bfce4edf559646fbaac4d01b410284c2f0477f85c9300f33",
-      "documentCount": 133,
+      "agendaFingerprint": "b578383bc60e22e7266738e2187b423d045e86d382509a5f82bfaff0b8211632",
+      "documentCount": 134,
       "readableDocuments": 133,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d93b997f-ce65-403b-bc21-194c9e11ee93/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#25-TA-2497",
@@ -941,9 +1014,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/a4d4b963-b01c-423a-9ae8-22d50e0564f3",
       "status": "pending",
-      "agendaFingerprint": "0646043c3659f7710f35e40e44d697f66f559ac478ba983bffb49fb37a8de20a",
-      "documentCount": 60,
-      "readableDocuments": 60,
+      "agendaFingerprint": "f25a62700ef58921be9c4214eb4c02c083b42604b4fac43a34f370de8307cc20",
+      "documentCount": 61,
+      "readableDocuments": 61,
       "unreadUrls": [],
       "reasons": []
     },
@@ -999,9 +1072,13 @@
       "status": "pending",
       "agendaFingerprint": "abcf085255aed67c7e89ce11a9ada8d06dfd4c780d044ed371db2bf818d596f1",
       "documentCount": 23,
-      "readableDocuments": 23,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 22,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bb8d002d-3d14-4dd4-980f-24cbb4bf27ef/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2469",
@@ -1013,9 +1090,14 @@
       "status": "pending",
       "agendaFingerprint": "993b9b5cc48e26e049ab714d19f11aa701e52b89835e57778d4864da274dd130",
       "documentCount": 34,
-      "readableDocuments": 34,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 32,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bab90c39-4f81-430c-a7fb-b5e3a358bd6d/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e77e4bea-b075-4ad9-b0da-7981bef984f0/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3173",
@@ -1043,9 +1125,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/6aab098e-dd00-46b1-8ec3-86d11cfa2a14",
       "status": "pending",
-      "agendaFingerprint": "8a7f4e1f38a842249d73e02e5daf2ac3cf9e59bc71f2d3c4adc7c3b742887af3",
-      "documentCount": 22,
-      "readableDocuments": 22,
+      "agendaFingerprint": "6559e2fe8e5dd3abcd3b9bd1d354519b88471921c9e342ca0140528d53277d2a",
+      "documentCount": 26,
+      "readableDocuments": 26,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1103,9 +1185,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/6af127e7-40a7-4a8b-ae66-c3d6ab14a339",
       "status": "pending",
-      "agendaFingerprint": "9bf057efb89ad6af2ae0ef7a045c8be21aaac807b077b60af4ae3e3b1c18bae2",
-      "documentCount": 23,
-      "readableDocuments": 23,
+      "agendaFingerprint": "9c98699dcb3c323190225f31cc45eeb7531a7e75967288f149260a09f0a29e91",
+      "documentCount": 28,
+      "readableDocuments": 28,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1117,11 +1199,16 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/04640ede-dcd5-4ba1-96f1-727b7c6205c0",
       "status": "pending",
-      "agendaFingerprint": "5b0111ecdf738c141c196a4b8bcbc3b127c785ea6b330d1f3090fedee00626d4",
+      "agendaFingerprint": "57ea09967401320edb86ab89843b67c5d99b9596e4890f3ea963504f791c7f13",
       "documentCount": 25,
-      "readableDocuments": 25,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 23,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b8c346c0-c2d7-4c94-a729-af0e6b36a881/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/eb82363d-d9c1-4ed7-a2df-f04e0e784784/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2202",
@@ -1147,9 +1234,13 @@
       "status": "pending",
       "agendaFingerprint": "2c41c4be255bf690e4479dc6467f43fea4700b0e3dc0d6b839b6d4667cfe1344",
       "documentCount": 54,
-      "readableDocuments": 54,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 53,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e4c55143-31fe-4469-acf7-a9d5b68416db/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2344",
@@ -1161,9 +1252,67 @@
       "status": "pending",
       "agendaFingerprint": "89ffad5b4fb4a2489a4b4d915848f5a246286ec69b0aa9f942d9bdfd7be8be0e",
       "documentCount": 50,
-      "readableDocuments": 50,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 49,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cd62c67f-950d-4bff-8b78-a496e8f9d1ba/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3127",
+      "id": "26-TA-3127",
+      "title": "(iekļauts papildus) Rīkojuma projekts \"Par Valsts administrācijas skolas likvidāciju\" [3 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/4d1149cc-4c2b-4802-ac1b-5e1c09402bd9",
+      "status": "pending",
+      "agendaFingerprint": "bcf087ecf0ba60089e3afc67a3911028634590ac11d085be472f408ed27e5dfc",
+      "documentCount": 14,
+      "readableDocuments": 13,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cb912867-2c2e-462b-94bd-6416157a2206/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#24-TA-2909",
+      "id": "24-TA-2909",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Īpaši aizsargājamo nemedījamo un migrējošo sugu dzīvnieku radīto zaudējumu noteikšanas kārtība\" [3 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/40fb20eb-e464-4a8c-8fbb-83fec8e4815c",
+      "status": "pending",
+      "agendaFingerprint": "de22107a633ba966a8708df39a438f63bbc5592d5196ba5af2267a97b8be70b4",
+      "documentCount": 89,
+      "readableDocuments": 88,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e02267a7-4f47-4037-815f-149940c105b5/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-1804",
+      "id": "26-TA-1804",
+      "title": "(iekļauts papildus) Noteikumu projekts \"Noteikumi par valsts nodevu par migrācijas pakalpojumiem\" [3 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/62e79136-82cd-43cb-a3b3-4988570ca5af",
+      "status": "pending",
+      "agendaFingerprint": "f612f3b5c689eb13e56ca567ca682c245250f586c592f5d4803f71fce4e1d67b",
+      "documentCount": 50,
+      "readableDocuments": 49,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bf89fcf5-67d2-4f73-a354-959f50000341/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#24-TA-115",
@@ -1175,9 +1324,14 @@
       "status": "pending",
       "agendaFingerprint": "5631589efae31bd49f9c9a2080d8a4698dd4b5024590a267e4f10ebe8e3a492f",
       "documentCount": 70,
-      "readableDocuments": 70,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 68,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d4182fcc-7305-4ceb-94a0-85c3cadc416e/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/dc9aece4-eb67-409e-b9cd-fa539b5a33ad/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2311",
@@ -1210,20 +1364,16 @@
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-1197",
       "id": "26-TA-1197",
-      "title": "Informatīvais ziņojums \"Par Ministru kabineta 2025. gada 25. marta sēdes protokollēmuma (prot. Nr. 12 35. §) 3. punktā un Ministru kabineta 2026. gada 30. jūnija sēdes protokollēmuma (prot. Nr. 35 58. §) 4. punktā dotā uzdevuma izpildi\" [2 dokumenti]",
+      "title": "Informatīvais ziņojums \"Par Ministru kabineta 2025. gada 25. marta sēdes protokollēmuma (prot. Nr. 12 35. §) 3. punktā un Ministru kabineta 2026. gada 30. jūnija sēdes protokollēmuma (prot. Nr. 35 58. §) 4. punktā dotā uzdevuma izpildi\" [3 dokumenti]",
       "meetingDate": "22.12.2026. 12:00",
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
       "url": "https://tapportals.mk.gov.lv/legal_acts/aeaecc4c-96f2-40b6-994f-b9f889ce8c34",
       "status": "pending",
-      "agendaFingerprint": "c0a75f4562df0b72d3e8a8c339596341cdb80cd5b70be2929aaa45b8a29353cd",
-      "documentCount": 63,
-      "readableDocuments": 62,
-      "unreadUrls": [
-        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f1d41adf-121f-47d7-99ed-157fcd812fa6/preview.docx"
-      ],
-      "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
-      ]
+      "agendaFingerprint": "ae7da8a274503cb5af1184e41ddcc683485fa7ea88fd743983cd2a4957ee22d8",
+      "documentCount": 66,
+      "readableDocuments": 66,
+      "unreadUrls": [],
+      "reasons": []
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2691",
@@ -1254,6 +1404,20 @@
       "reasons": []
     },
     {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-3155",
+      "id": "26-TA-3155",
+      "title": "(iekļauts papildus) Informatīvais ziņojums \"Par izmaiņām valsts līdzfinansējuma izlietošanā projekta \"Liepāja – Eiropas kultūras galvaspilsēta 2027. gadā (Liepāja 2027)\" īstenošanai\" [2 dokumenti]",
+      "meetingDate": "22.12.2026. 12:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/46906da8-a67c-49a0-8cfc-d38da73c04cc",
+      "status": "pending",
+      "agendaFingerprint": "fd0f6bcffc7cc7865c0d7aae678f521a3be26e76c982427173f76c4551e1eb67",
+      "documentCount": 14,
+      "readableDocuments": 14,
+      "unreadUrls": [],
+      "reasons": []
+    },
+    {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2985",
       "id": "26-TA-2985",
       "title": "Atbildes projekts Saeimas Publisko izdevumu un revīzijas komisijai (par Valsts kontroles lietderības revīzijas ziņojumu \"Vai pašvaldības lietderīgi pārvalda nekustamos īpašumus\") [2 dokumenti]",
@@ -1263,9 +1427,14 @@
       "status": "pending",
       "agendaFingerprint": "9a6003b79ca52df0f96595dbf00224dd1412e67f58e0aef26ab8c2206492e256",
       "documentCount": 5,
-      "readableDocuments": 5,
-      "unreadUrls": [],
-      "reasons": []
+      "readableDocuments": 3,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/da077333-c14d-4539-8dd8-8f6dbeaf8ee0/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e2d60b29-6463-4641-b27a-a65c74e79357/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4a03dc08-c7ad-43b4-ac97-9aef369de35a#26-TA-2428",
@@ -1361,14 +1530,34 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/00c9c75b-b1fe-4297-9c3a-80a25110e309",
       "url": "https://tapportals.mk.gov.lv/legal_acts/2e5e5975-5665-48f8-9f44-e8d981109f4d",
       "status": "pending",
-      "agendaFingerprint": "0c52809af23a16824f35b71fcec10a7670c89a6b78a4941ae707ae1c6bdfe408",
-      "documentCount": 12,
-      "readableDocuments": 11,
+      "agendaFingerprint": "79032930b39c44bb6fc6d82a3668a0582981f947bba5cb597e705d397bbc6172",
+      "documentCount": 10,
+      "readableDocuments": 9,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/d5453b69-4ee1-43c9-b10f-3428bce58ac6/download"
       ],
       "reasons": [
         "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
+    },
+    {
+      "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/00c9c75b-b1fe-4297-9c3a-80a25110e309#26-TA-3182",
+      "id": "26-TA-3182",
+      "title": "Par veicamajām strukturālajām reformām un pasākumiem, kas iekļaujami likumprojektā \"Par valsts budžetu 2027. gadam un budžeta ietvaru 2027., 2028., 2029. un 2030. gadam\", lai nodrošinātu fiskālo nosacījumu ievērošanu, sagatavojot minēto likumprojektu [2 dokumenti]",
+      "meetingDate": "21.12.2026. 18:00",
+      "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/00c9c75b-b1fe-4297-9c3a-80a25110e309",
+      "url": "https://tapportals.mk.gov.lv/legal_acts/cc895d33-a11d-4eb0-8ff3-cf1503509a5f",
+      "status": "pending",
+      "agendaFingerprint": "d90319969a99d6b34baf7c1f341b256e9ed8c75930ad0c39fa655c97c62d1253",
+      "documentCount": 7,
+      "readableDocuments": 4,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/attachments/legal_acts/document_versions/0b5490c4-464e-4775-9a5f-d6a4efce4d36/download",
+        "https://tapportals.mk.gov.lv/attachments/legal_acts/document_versions/465c00b8-5c42-41af-82ef-4445cb6d57e7/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/df5ff563-39d3-4863-a0fa-9d6422073f73/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -1379,9 +1568,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/cd8bf6b5-6280-4eaf-a17c-7c72371f8ac2",
       "status": "pending",
-      "agendaFingerprint": "1c7dcfb7e8aecbb07e890447ef538d7741e4fcae6a2b6fc8ec171c2846f1e3e9",
-      "documentCount": 12,
-      "readableDocuments": 11,
+      "agendaFingerprint": "772ec74bca26a5bfe5fece716810227de4910ff4cb9e09abbd6d73205c5ef9c9",
+      "documentCount": 13,
+      "readableDocuments": 12,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f8c0f7dd-7576-4585-a3ed-b850fc27e55e/preview.docx"
       ],
@@ -1397,9 +1586,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/b617dd23-0c63-49fc-96d8-9a2615fa2d14",
       "status": "pending",
-      "agendaFingerprint": "cfe383752e875f42febefea777d0fc0aa5b8d7db4e8535ea4e7e674096b763a2",
-      "documentCount": 12,
-      "readableDocuments": 10,
+      "agendaFingerprint": "8aa5b00174e739d4aefc0213a97c756eceaa91ce8e9b7a2b522229fbe8e7ff8c",
+      "documentCount": 13,
+      "readableDocuments": 11,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f47fa629-c4fe-4013-be1e-d81469067eed/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f9a971b0-1d38-4786-9b26-ef93da90dbfe/preview.docx"
@@ -1416,11 +1605,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0091c37a-775c-4c80-b10e-cb65f4a4b9cb",
       "status": "pending",
-      "agendaFingerprint": "64d7db31052ad6134b728919c8309f194a2693f91266f9cb58d8a5d8d251c888",
-      "documentCount": 57,
+      "agendaFingerprint": "731f483ed39a582682fdb0d3d2ef658a095d3672a418c3e85e60248d06d4c1ed",
+      "documentCount": 58,
       "readableDocuments": 57,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ceb7f97b-dda6-4b4a-8b5e-d3e4fa0b36b4/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2396",
@@ -1430,11 +1623,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/1e863ca7-9b8f-4e1a-9716-ae0d96c397fb",
       "status": "pending",
-      "agendaFingerprint": "7bf77e28d744c0bc4766dc3a82be9f7e8aea9bb9508f974cd77acffe18ca8738",
-      "documentCount": 17,
-      "readableDocuments": 17,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "61ae42b109b15ca6611e29c7eeab0b58f5803eb024435711549affabc276f88d",
+      "documentCount": 18,
+      "readableDocuments": 15,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c8f92d79-5595-4f88-a751-440784bcc128/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/dc23415c-6cb7-4db2-b049-e8893d99be7f/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ead8b090-a9b7-4df4-8d7e-17fb31eb2930/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2763",
@@ -1444,9 +1643,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/23821233-7f25-404a-9562-826c1deb5f57",
       "status": "pending",
-      "agendaFingerprint": "6e157e16a75369b06981ae9e5e77cc30d8c2fe487a884a386e5c7ab53bb9bb38",
-      "documentCount": 16,
-      "readableDocuments": 15,
+      "agendaFingerprint": "51051a63824d1891e3d4024b0364631e2d47b991d87bea9f43bc44e4e166f315",
+      "documentCount": 17,
+      "readableDocuments": 16,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f9294651-aad2-4428-9afe-d13dc171e040/preview.docx"
       ],
@@ -1462,9 +1661,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/f85350db-3e3d-43bd-8c9d-87fc0c7a8e23",
       "status": "pending",
-      "agendaFingerprint": "061fe5cbb8f4f088d0bbc9924149b255bfd9a6583012fddb1522572a8061b1a2",
-      "documentCount": 397,
-      "readableDocuments": 392,
+      "agendaFingerprint": "a9729d27ac01274814e960f58e8a9bae26c73434616ed6621a812cd13f396f34",
+      "documentCount": 398,
+      "readableDocuments": 393,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0ed560fe-0e51-47dd-8273-9bde8b5467be/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/87eab114-4c74-4715-b9c8-4526a569366b/preview.docx",
@@ -1484,9 +1683,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/e0f9f29d-5083-4856-8217-91667e97d765",
       "status": "pending",
-      "agendaFingerprint": "f3807d7d0b0bfb93e9ded627a01183b589dd3ebeb565d5b721eaa075188e8fdd",
-      "documentCount": 45,
-      "readableDocuments": 45,
+      "agendaFingerprint": "701a0edb53e0c80413512ced47ff3a20a89e8f65b6897bb4b1e52faf408e79e2",
+      "documentCount": 46,
+      "readableDocuments": 46,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1498,9 +1697,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/e0dd9116-cf41-4742-90fb-67795fe2cb0f",
       "status": "pending",
-      "agendaFingerprint": "bee89c4cd4677fe85f485293b55bb94b76938f4a73f9d59627b6d66b77187067",
-      "documentCount": 61,
-      "readableDocuments": 61,
+      "agendaFingerprint": "54e0e78832a60e0eaef8af84fec7a222797b542e1422266b0a7c44e97259d183",
+      "documentCount": 62,
+      "readableDocuments": 62,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1512,9 +1711,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/23edabed-f4ad-411f-90e9-812e37fbd8c6",
       "status": "pending",
-      "agendaFingerprint": "48473ef205a6ec1b39f6aae240613471afb4c166e633cfe8668fac1bb2e010b8",
-      "documentCount": 17,
-      "readableDocuments": 17,
+      "agendaFingerprint": "08f782f959538e156b5a5e7d9cc210be83daad9f6d35af351aff77a1c015b2dd",
+      "documentCount": 18,
+      "readableDocuments": 18,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1526,9 +1725,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/45bfc598-327d-4e6d-8be6-72bccc98219a",
       "status": "pending",
-      "agendaFingerprint": "b259bec0ae3797053df7206a49ec02fc3b1469d58dff4c96e309469b453aacab",
-      "documentCount": 15,
-      "readableDocuments": 15,
+      "agendaFingerprint": "27bd49b0de0a6c0fba73ea1cca6bcd0dc1d182d76b95c50130b3a0fb1b1db1eb",
+      "documentCount": 16,
+      "readableDocuments": 16,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1540,11 +1739,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/056b0b9f-038c-4bcd-ab99-a3e48e7b7f4d",
       "status": "pending",
-      "agendaFingerprint": "0eccb14b9462143af720dc6d9d01c6da4ae43b7fe509a61d6d6b4cbc05dfcef7",
-      "documentCount": 57,
-      "readableDocuments": 57,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "f3c9d4f4692cd7d04c626f76b6ba377fe3cc81d53f0551ececcf096eb485892f",
+      "documentCount": 58,
+      "readableDocuments": 55,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0ddf3b23-cab7-4aa5-acbf-23b0bf6adcd4/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4e7be1f1-99f7-4273-bb11-9008aef62e9f/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e8858bad-3465-40b8-8cf1-93f1269ed4bc/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2822",
@@ -1554,9 +1759,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/25888043-e198-44eb-9e82-6a2565c2d76f",
       "status": "pending",
-      "agendaFingerprint": "094ba782a8c20c0e836c9e9f39b8fc47a0341d2db8a82fe9597e94771ae3bcdc",
-      "documentCount": 11,
-      "readableDocuments": 11,
+      "agendaFingerprint": "b951065c1cdd6e592c2257b5d6d078608076a4d6a1fe71a87e687bb2bde18850",
+      "documentCount": 12,
+      "readableDocuments": 12,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1568,9 +1773,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/d4b5fe1c-a4b5-45b8-b56d-dd4b197b3aab",
       "status": "pending",
-      "agendaFingerprint": "4dd17669e3c6eaeeb104f1a79461a9c0a20cbb1a878fd4c9f7c5653f0e2d000f",
-      "documentCount": 99,
-      "readableDocuments": 99,
+      "agendaFingerprint": "4e8924a2416be1a9849915dd859856b5502c5ab05a04a3fb70ccb7f9ea9b2273",
+      "documentCount": 100,
+      "readableDocuments": 100,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1582,9 +1787,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/331e08f8-d29f-4a5c-9afe-3c83e7fe7283",
       "status": "pending",
-      "agendaFingerprint": "22d97805340b456599c61fcb5ce973ac9dc3a929bd8d3603bdeaef34a0bb4d8f",
-      "documentCount": 22,
-      "readableDocuments": 22,
+      "agendaFingerprint": "598184de78eae0ff26d5499565dfe0e3b5a5c1430e5eb2ec118505a23ca3099d",
+      "documentCount": 23,
+      "readableDocuments": 23,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1596,11 +1801,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/5481ca59-dff9-45a6-b1da-4ea14068e660",
       "status": "pending",
-      "agendaFingerprint": "ce9204a9b6c9ea213b950121e296e317845bd038ccf59e87180774e691b7e676",
-      "documentCount": 34,
+      "agendaFingerprint": "bb7b1920171b684ca90f4a0e079e9b195624c57652e7d43618abdec765f383af",
+      "documentCount": 35,
       "readableDocuments": 34,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d9770820-c3c8-4c6d-b05a-c452b09247a2/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#25-TA-1853",
@@ -1610,9 +1819,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/79e475d7-c849-4f17-bff4-9daec2069dab",
       "status": "pending",
-      "agendaFingerprint": "a0efb058ada1f8af505aa5eb56e853fcf31240296d8a00c290b7bcb760eb2377",
-      "documentCount": 55,
-      "readableDocuments": 55,
+      "agendaFingerprint": "e68a4a01cb32011584b18142d9b03ae34d104596ab97fa72ae2738ff763e36ba",
+      "documentCount": 56,
+      "readableDocuments": 56,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1624,11 +1833,21 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/5c636112-a693-4b64-863a-a65a5513de8a",
       "status": "pending",
-      "agendaFingerprint": "ea7431807c3d011925e99ac268440a890f9a53b05b731a3f63fafa3bab54b042",
-      "documentCount": 48,
-      "readableDocuments": 48,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "a3bd552e6a522b8efccbbd21c2b792050839c72ea2a171069699649c304be215",
+      "documentCount": 49,
+      "readableDocuments": 42,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/2e295e99-0c8f-481e-b6c2-6d1821dd44c8/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4f0574f1-67b6-47b1-a645-d04306b5b1af/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/5d6fb161-3ade-435d-baee-45757a9f52bf/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/965bf023-c2c0-4e92-ae84-0138f84b23ee/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/a6af8349-1f25-4015-94df-61057fdece88/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bddc94ae-3d8c-4666-b71f-04f9b5601c53/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/dd9f652b-ae5b-4310-849c-af483375c8d5/preview.docx"
+      ],
+      "reasons": [
+        "7 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2968",
@@ -1638,9 +1857,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/cc7dca9e-4b8d-4077-93d1-8a4c32944076",
       "status": "pending",
-      "agendaFingerprint": "3f55400f2422566577f444a6eaca27d0ad7cc539c99f040b228918ed646b29e8",
-      "documentCount": 11,
-      "readableDocuments": 11,
+      "agendaFingerprint": "7da516483b5bf74fc17044ab38a09339ca6a9d4393a78614e631692111444997",
+      "documentCount": 12,
+      "readableDocuments": 12,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1652,9 +1871,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/b39827fa-88e9-4975-b8d4-04b9bea8b0fb",
       "status": "pending",
-      "agendaFingerprint": "d37f36c24a97e45561f528a609c354d954d78b5c7a910fce3b5f0cba8cf51dde",
-      "documentCount": 10,
-      "readableDocuments": 10,
+      "agendaFingerprint": "602ebb1e66f78a65bacd9016b5da08202c78c060332a01075bdf4d23679cf902",
+      "documentCount": 11,
+      "readableDocuments": 11,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1666,11 +1885,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/9912edb5-aa66-4c93-b81a-8013405a2636",
       "status": "pending",
-      "agendaFingerprint": "5ea0704c0a55d1de2dfef74232813bcaef1be333c3cd9560aaf57d8fc8d82081",
-      "documentCount": 10,
+      "agendaFingerprint": "3e66dd28e4967c6df39fb8fb5ca008cd4b8427d0de6032a7b5aa3bf038d36e07",
+      "documentCount": 11,
       "readableDocuments": 10,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bb1328a8-820e-49c0-b78d-97081377a6f3/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2657",
@@ -1680,11 +1903,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/5d68216b-6a51-411d-a17d-07d82588b020",
       "status": "pending",
-      "agendaFingerprint": "3c3193bd13e1cb6aa456d2f19df51fb39d77e25f047caaabe217986f2f9fb08c",
-      "documentCount": 12,
+      "agendaFingerprint": "159f1825ffea985a2c4519cfafca7216621385f3bedf75c588b634ee5d39435a",
+      "documentCount": 13,
       "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d8f84d9c-8fb0-47e7-92bc-a98b72da3062/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2020",
@@ -1694,11 +1921,16 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/8e7ccea1-30c2-49ee-94c5-2266e02afcea",
       "status": "pending",
-      "agendaFingerprint": "1ce02d4416de1e7bf248d63e624d8142a1791fd6987070c8c87e64ad8f380e8e",
-      "documentCount": 29,
-      "readableDocuments": 29,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "4fa768a38c8cd1d58fef84ddee602e630be4ce06f947fa99b7735a82299d0222",
+      "documentCount": 30,
+      "readableDocuments": 28,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d7df272b-57c7-4e6e-a8dd-5d6ae3bf2e98/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/eb08df6e-7280-4c6d-86a8-b42ba0e914d6/preview.docx"
+      ],
+      "reasons": [
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-1344",
@@ -1708,11 +1940,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/d096fc20-c388-4b19-8d3c-981694253286",
       "status": "pending",
-      "agendaFingerprint": "dd20f40deb2b3bfd1c3a6a7c494cc4faada3f21dde64fba63409c44497b5d392",
-      "documentCount": 23,
+      "agendaFingerprint": "f9de4fd88702dff820ee2d46a38ac855eeb01502f74b1aff9147acecd6ae751c",
+      "documentCount": 24,
       "readableDocuments": 23,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f02faeb7-7ffb-48e2-8ef3-49d9b5695c56/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2177",
@@ -1722,9 +1958,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/28752b1c-4364-45d7-a906-0f13f37bb89b",
       "status": "pending",
-      "agendaFingerprint": "a903873b2f6b0bbc1a5a9b74bfd8da3f6d9c0bdec05cea79e23236137eb29cec",
-      "documentCount": 25,
-      "readableDocuments": 25,
+      "agendaFingerprint": "9fe41ee0f97e5923c3397a11b7cc16388ea64354a7c1ef3a9e9748dc3df20f90",
+      "documentCount": 26,
+      "readableDocuments": 26,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1736,11 +1972,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/85b65012-29be-46b0-b010-1ae2a0f626ff",
       "status": "pending",
-      "agendaFingerprint": "49b3d7ccf11842f4009bc20ca546d61f0b50c1f4aedc243abe9ddcd56ca2d9f0",
-      "documentCount": 23,
-      "readableDocuments": 23,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "d8d24baf998daea7ccd7795dda42ae0b24d44bd241da362f45e1bee95ca596f9",
+      "documentCount": 24,
+      "readableDocuments": 21,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cc55281f-a6aa-4198-a042-b80f6e35de57/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d8a3d314-d9c2-4f15-9265-a53943db0202/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ed172291-b6e7-4639-8bca-b381c007fcf1/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2178",
@@ -1750,9 +1992,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/32459fe0-b359-47ba-9f45-32770c66d422",
       "status": "pending",
-      "agendaFingerprint": "33b52fbe1e8edb63a2eb66acf4462af3e9fe734f2c53ea801adb9a6470f61d5b",
-      "documentCount": 25,
-      "readableDocuments": 24,
+      "agendaFingerprint": "cf8c3dfa39ec4c3ba275b15d53b85f21df641ae158ae694bcddf3b0647a7d144",
+      "documentCount": 26,
+      "readableDocuments": 25,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f461e3ab-b824-4d67-9b78-17b9dd592027/preview.docx"
       ],
@@ -1768,9 +2010,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0a4bdd7c-161d-434d-b8f3-b066425f6ee6",
       "status": "pending",
-      "agendaFingerprint": "03fce2ab4910324e2f173cce5049c5cdc3ac0fdf1d51aebc20523ea4b297011e",
-      "documentCount": 11,
-      "readableDocuments": 11,
+      "agendaFingerprint": "55102917d5c955c169967244957e0c87b26c906e1df5347d1ad62522177661ab",
+      "documentCount": 12,
+      "readableDocuments": 12,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1782,11 +2024,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/e8a35c30-b8ec-411c-8c74-59ada6b1263b",
       "status": "pending",
-      "agendaFingerprint": "e269dc242ced06ba372a47e2c6646832a59a4b1f32fd1f80460ced2c0a968b71",
-      "documentCount": 23,
+      "agendaFingerprint": "d148a4f8cca02ed5cbe33a8480d5bcf72bf8510c7160835a9a691055d212f05c",
+      "documentCount": 24,
       "readableDocuments": 23,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e9e5bf5e-fced-47f9-a2f9-ed440f7ce850/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2746",
@@ -1796,9 +2042,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/5e250401-1fea-415c-925b-98946fdfcb6d",
       "status": "pending",
-      "agendaFingerprint": "4fc0b6b49cb5a55737cf033fb503aa54dbb0a1475b11e1a90716526a1723dd44",
-      "documentCount": 26,
-      "readableDocuments": 26,
+      "agendaFingerprint": "42a536e6a8cb73d2482b5c9f0d78afb1cd22bad3199d2a5449620f255ea41e9a",
+      "documentCount": 27,
+      "readableDocuments": 27,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1810,11 +2056,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/fe363a84-b3e3-42ad-b102-4b00d6eea728",
       "status": "pending",
-      "agendaFingerprint": "b7eb847787d0e15f5014af8b719101ae583d7b4c0c481f29ef1c926c21165b0e",
-      "documentCount": 40,
+      "agendaFingerprint": "8cd47780ee55593307003f01796bd36bea32bf078dc8407298302487586c2b98",
+      "documentCount": 41,
       "readableDocuments": 40,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e12e5994-ab0a-477e-9dc6-7e3dcd5374ec/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-3105",
@@ -1824,9 +2074,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/893d3c61-ce07-4f52-93e5-35396629f719",
       "status": "pending",
-      "agendaFingerprint": "195029c452d42e914bc35a881d4b8d266110e61a7bf576ae526eb549722c7650",
-      "documentCount": 10,
-      "readableDocuments": 10,
+      "agendaFingerprint": "5577c63ad6d68fc72a8057a9725edf2571e93d2d7e40e4f75f90ba5412ec58e0",
+      "documentCount": 11,
+      "readableDocuments": 11,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1838,9 +2088,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/fa77562a-6155-49c9-af1f-e2753102b67d",
       "status": "pending",
-      "agendaFingerprint": "012acf648b2e145f35106eccf858b44ad3bee5ef56a819d0255757f5dc54c07a",
-      "documentCount": 16,
-      "readableDocuments": 16,
+      "agendaFingerprint": "0982cac5f04e4bbf5024fc9cfd186ac6dadf87f124a74d55f5f78715ad811046",
+      "documentCount": 17,
+      "readableDocuments": 17,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1852,11 +2102,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/7381dd1e-76d9-4980-80bf-b96fd1b1a601",
       "status": "pending",
-      "agendaFingerprint": "c378741052fe1fd6da2d7808123fb59f00d814ffc6210a84904bbf683e206524",
-      "documentCount": 12,
+      "agendaFingerprint": "53dc1f3ff7ffc99734dfda6c1d648d6ab6aab83d7e3778ca4291dec0929a1ea6",
+      "documentCount": 13,
       "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d0063b67-15b7-4d89-823e-c7f70842e132/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-1608",
@@ -1866,9 +2120,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/560af96a-cf62-4a46-9829-44da38fd3e98",
       "status": "pending",
-      "agendaFingerprint": "d8bc283b49f583bf184d121563fe343bb822c65449b93997b77e0078686fcf90",
-      "documentCount": 30,
-      "readableDocuments": 30,
+      "agendaFingerprint": "115f2267d87babc63feab5b9baf908bae12fb0bf76013c6b535fc87097edb185",
+      "documentCount": 31,
+      "readableDocuments": 31,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1880,9 +2134,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0773b57f-cc0d-4251-9666-877c924cb8ea",
       "status": "pending",
-      "agendaFingerprint": "4daecde9ba0fde0d08f8f0742c13e2d0104527800f6fadaf8377cd5931105b43",
-      "documentCount": 10,
-      "readableDocuments": 10,
+      "agendaFingerprint": "f01f2c731e014dd475e35d52fc921db59d5899f678904f7cfa01dca230d51669",
+      "documentCount": 11,
+      "readableDocuments": 11,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1894,9 +2148,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/fea89ee3-1d43-470c-9ee7-e8e73c25713b",
       "status": "pending",
-      "agendaFingerprint": "06eb13b9b6b411d6eec7422500e0597a0664f2f34836953666d02b6223ce2995",
-      "documentCount": 17,
-      "readableDocuments": 17,
+      "agendaFingerprint": "d0ed4a9bbb6cd55ad480478ec735d340fcec5d9301fb27effdd791e995de0f8c",
+      "documentCount": 18,
+      "readableDocuments": 18,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1908,9 +2162,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/24d92024-9ca6-4d1a-be95-117026c3d72f",
       "status": "pending",
-      "agendaFingerprint": "715e7315f00509afd8a7f28df0e20f1b1366c8eb13528eac9b9dc8b4d5b85a87",
-      "documentCount": 11,
-      "readableDocuments": 9,
+      "agendaFingerprint": "be83fc262df7e11df40f1bbbf741c8305d3adbeac0e32d7984ef0a8677145c71",
+      "documentCount": 12,
+      "readableDocuments": 10,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f3312edc-713a-42e6-beed-3e1642672159/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/fb657950-18cf-4dd3-b269-1cad255a528d/preview.docx"
@@ -1927,9 +2181,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/8d9bc3ce-4357-4a80-9827-ef3fa2d55de1",
       "status": "pending",
-      "agendaFingerprint": "d2ce85deff6d54cbb258a186fb98801bf8c94383a14d6dd4b361547358c4adad",
-      "documentCount": 12,
-      "readableDocuments": 12,
+      "agendaFingerprint": "60db86b5d9395ed093136d4a891fcddaf7bfb7fe7ac014527bc2878503070a71",
+      "documentCount": 13,
+      "readableDocuments": 13,
       "unreadUrls": [],
       "reasons": []
     },
@@ -1941,11 +2195,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/f129d80d-5dac-4c0c-8121-6db80256e8dc",
       "status": "pending",
-      "agendaFingerprint": "c31b95006c75b50808166cca38b345a64e2aa0597ee7fd4642e2cc7bfc9562d8",
-      "documentCount": 10,
+      "agendaFingerprint": "73213df8668d8f37665ae51f6e274bd3d0e7bde85c7b07cbe14b3d997c164412",
+      "documentCount": 11,
       "readableDocuments": 10,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d3a8db09-f50b-4f8b-8e78-95abf5cc8426/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-3022",
@@ -1955,14 +2213,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/a30e5748-2a41-4f73-b947-9fa4d3216932",
       "status": "pending",
-      "agendaFingerprint": "8c1c41bdc5a5ebad602757f7a06a7406f9eb2fe323f355141da76a45c6086b9d",
-      "documentCount": 13,
+      "agendaFingerprint": "a27040f81279251d35b8c5a140352134850224016bba0c3db99d4711f257aa15",
+      "documentCount": 14,
       "readableDocuments": 12,
       "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e47c52f1-f50b-4bb0-ba77-ba5c3af83b96/preview.docx",
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f2aaf443-905f-4468-9323-944a246dc8a1/preview.docx"
       ],
       "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+        "2 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
       ]
     },
     {
@@ -1973,11 +2232,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/70058ef5-e0bb-48be-89cf-8cc7dada6fbd",
       "status": "pending",
-      "agendaFingerprint": "a75108b3915523baa036cdced1d907eec29624546afa723e6b0f397adb448151",
-      "documentCount": 9,
+      "agendaFingerprint": "f4a79bc33c60fb804839051cc7f5a61dd522a41b77d5216a09532b3ca9bfebaa",
+      "documentCount": 10,
       "readableDocuments": 9,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/bb3390c3-5350-4817-a07b-73ae300ed4ce/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-3129",
@@ -1987,9 +2250,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/3c961766-1626-41fb-a90b-4aba8add1a7a",
       "status": "pending",
-      "agendaFingerprint": "b052e9fa69609992cdf677f1222744e9b28d3430f36f05b983221046f72bf85e",
-      "documentCount": 10,
-      "readableDocuments": 10,
+      "agendaFingerprint": "0c317ca4429a5bd9ed29e928f326f31d8433746a803662b834b6b2a271b9ea4b",
+      "documentCount": 11,
+      "readableDocuments": 11,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2001,11 +2264,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/e1766e34-fe36-4aaa-933f-48fc8125e3f9",
       "status": "pending",
-      "agendaFingerprint": "3946734a47731b98d3da35545cb3d88a76d36ad2db4b1c38dc32afe539cade45",
-      "documentCount": 8,
+      "agendaFingerprint": "2668676b2aafb4d91f8407c0b5489c89f639c80bc286b30858a5b18216671ae4",
+      "documentCount": 9,
       "readableDocuments": 8,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/edce9875-b7c5-44e4-9fd0-e9ed542fc253/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-85",
@@ -2015,9 +2282,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/16f3273e-75bf-42e9-a6cf-17a09afb2224",
       "status": "pending",
-      "agendaFingerprint": "d0f0240e1acb0169350aa0190370505b8e987c84f4e61284f58b702bbf689247",
-      "documentCount": 42,
-      "readableDocuments": 42,
+      "agendaFingerprint": "15e7969a1181c6e0a937e4ee747f9601ab88aefa8f139a7de42d77153a624fba",
+      "documentCount": 45,
+      "readableDocuments": 45,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2029,9 +2296,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/830cc96a-1124-4775-a8a3-afe3ec0d7a01",
       "status": "pending",
-      "agendaFingerprint": "a17fbdadd8c84f73885b230ce671e80cad60417933010b37762b980cfb60d668",
-      "documentCount": 45,
-      "readableDocuments": 45,
+      "agendaFingerprint": "e89aca347fa68cd519562e0a23134da6a961f1ae5a331a4ae00ccf32fb2372a0",
+      "documentCount": 52,
+      "readableDocuments": 52,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2043,11 +2310,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0eb64249-ac61-4d92-b564-43bce9c6a164",
       "status": "pending",
-      "agendaFingerprint": "f9b5a8affe135e946888427e3b3f11f461d7fdee65a63ddaa015c579321cc5cb",
-      "documentCount": 129,
+      "agendaFingerprint": "1699929947d69dac82e0dc214576b221c8d5d2158eaa363706a0bfc1f042b046",
+      "documentCount": 130,
       "readableDocuments": 129,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/d93b997f-ce65-403b-bc21-194c9e11ee93/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#25-TA-2497",
@@ -2057,9 +2328,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/a4d4b963-b01c-423a-9ae8-22d50e0564f3",
       "status": "pending",
-      "agendaFingerprint": "2f510622b3cf33ae37ceadf767a8cdc0e56be808c3d56271dfe9c0e1f46b7041",
-      "documentCount": 60,
-      "readableDocuments": 60,
+      "agendaFingerprint": "75af7d68a4c02d3978a05f64cebd5f3a91712c1c17dde2c1fd2a384771022881",
+      "documentCount": 61,
+      "readableDocuments": 61,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2071,11 +2342,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/21c1c5db-8189-44bc-8a7e-d8548a483e02",
       "status": "pending",
-      "agendaFingerprint": "bdbc6bdc7b6d6303f5c23910ec27b70b91e4f495a64be7a118ddf12f10367c93",
-      "documentCount": 89,
-      "readableDocuments": 89,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "876436c4e2dfc50e1f22ee731d7f30c1a5be0a16622d2d032680d943098352d5",
+      "documentCount": 90,
+      "readableDocuments": 87,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ab9e024f-e580-42bf-a30c-a7b1f63db0f4/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cd6b1726-6f2d-4afa-b148-2f041c900be2/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e8ade326-9999-4e7e-b8ea-174188639923/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2765",
@@ -2085,9 +2362,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/4bdf2539-f3ff-44dc-bcdc-2c4f2c39cfb1",
       "status": "pending",
-      "agendaFingerprint": "f8569405d9a4727e54adb8884b528d3e2761d959da84257834c402e1a327515e",
-      "documentCount": 21,
-      "readableDocuments": 21,
+      "agendaFingerprint": "46b1767ea2974b9cd3212dcb5be7d1352e4a8785e5e6a318f811d67d5ce161ad",
+      "documentCount": 22,
+      "readableDocuments": 22,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2099,11 +2376,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/8099bc60-0db9-4c85-a7b4-b462893e1b40",
       "status": "pending",
-      "agendaFingerprint": "6fe45604404c93d0fcb9f4746d76fadfc7a731fdec7e8e035e8974e64c0b8289",
-      "documentCount": 14,
+      "agendaFingerprint": "353bba80df06f81dd0347409341d1fc538241ada067f1122ed8300d150d07f7c",
+      "documentCount": 15,
       "readableDocuments": 14,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/cda8704d-680c-47e7-bdad-2bd80f2d86ed/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-347",
@@ -2113,9 +2394,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/41f77003-2702-41a9-ac4b-e41c22948c31",
       "status": "pending",
-      "agendaFingerprint": "c02ea1c407badcd19e46a805baabad7de0e90bcede00b27c7c474f7ae4bcc026",
-      "documentCount": 100,
-      "readableDocuments": 100,
+      "agendaFingerprint": "8c573a57c0b62df596662ee13b81c6703f8834d534f528e02d56ca2b3ea50584",
+      "documentCount": 101,
+      "readableDocuments": 101,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2127,15 +2408,11 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/aeaecc4c-96f2-40b6-994f-b9f889ce8c34",
       "status": "pending",
-      "agendaFingerprint": "aa0b5ac9a99c708eb4eeb418cb138d2d08f32378cfddaeeb2617543a967687a3",
-      "documentCount": 63,
-      "readableDocuments": 62,
-      "unreadUrls": [
-        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f1d41adf-121f-47d7-99ed-157fcd812fa6/preview.docx"
-      ],
-      "reasons": [
-        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
-      ]
+      "agendaFingerprint": "79e62a47e71e3c127260a69b0092d9bb4165f94001eea47a11cbc6662876e4d1",
+      "documentCount": 66,
+      "readableDocuments": 66,
+      "unreadUrls": [],
+      "reasons": []
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-1161",
@@ -2145,9 +2422,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/da4f4e35-1a9c-4945-8044-e4a9b5e19d41",
       "status": "pending",
-      "agendaFingerprint": "fffb91519c2648f0da724b76a425de26bc785972c73dae7c7c1675fec20170c7",
-      "documentCount": 46,
-      "readableDocuments": 45,
+      "agendaFingerprint": "88428fb18b364a1560a5c556895c61708041da3b8df988f1eed9503b2e003d3f",
+      "documentCount": 47,
+      "readableDocuments": 46,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/attachments/legal_acts/document_versions/68973c51-07a4-4e69-81af-45477d35bb0b/download"
       ],
@@ -2163,9 +2440,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/3e5cf37a-929f-46b5-81f9-8e5652ea3791",
       "status": "pending",
-      "agendaFingerprint": "1101eef2d23b821444bf68ab4082a942bc5ed8f596c96a84f3162d003c0924e5",
-      "documentCount": 10,
-      "readableDocuments": 10,
+      "agendaFingerprint": "487a39156d1443e1e98d198a429fda94f5c8a2b3d2ce1065148af19cb10d0cd5",
+      "documentCount": 11,
+      "readableDocuments": 11,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2177,9 +2454,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/ba37625a-f0c0-448e-a86c-351f52f71b8a",
       "status": "pending",
-      "agendaFingerprint": "cb1638eb296411dd689c84b4786dd103fb5121518a61a8164c670aed6cfcde89",
-      "documentCount": 9,
-      "readableDocuments": 9,
+      "agendaFingerprint": "0d3f1880eda0613665f2a30e41ad2f487028da378b82b7e34508e041840f0980",
+      "documentCount": 10,
+      "readableDocuments": 10,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2191,11 +2468,15 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/050140c7-693e-4a31-8454-4fc7b17ad804",
       "status": "pending",
-      "agendaFingerprint": "9f0ef79b71884229da89e36967562fdb8a83f6f174b2e2d5a1b9372fc68a754f",
-      "documentCount": 12,
+      "agendaFingerprint": "38772ea12f46bbce0697ec3eb8b81c5f1267796eae3780475cd009342d03cbde",
+      "documentCount": 13,
       "readableDocuments": 12,
-      "unreadUrls": [],
-      "reasons": []
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b9b6ccb0-0c89-4c5e-919f-cc9f0319c5d9/preview.docx"
+      ],
+      "reasons": [
+        "1 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0#26-TA-2929",
@@ -2205,9 +2486,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/7762460f-8d5a-411a-b833-be54b1b20d8d",
       "status": "pending",
-      "agendaFingerprint": "175fe340051834f1b1a27df6e0992c25aa4b90464d3cb4abcfaa75664418c3ac",
-      "documentCount": 15,
-      "readableDocuments": 15,
+      "agendaFingerprint": "87c2b8e4f066d91284ef91662c69e050b3ce025a3718417044eb9ff221aabc72",
+      "documentCount": 16,
+      "readableDocuments": 16,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2219,9 +2500,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/531fad1a-e589-409a-b618-575d31ebb2f6",
       "status": "pending",
-      "agendaFingerprint": "4d540cc58e009e239ea2e7104dc76f98ecdc441b862a8b681367d44719eff775",
-      "documentCount": 9,
-      "readableDocuments": 9,
+      "agendaFingerprint": "17233629c87e7498685c89392930d587c2b5c260d87563732f1642ac6dbc8b29",
+      "documentCount": 10,
+      "readableDocuments": 10,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2233,9 +2514,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/c08b99aa-6de8-4af1-8217-09df61083233",
       "status": "pending",
-      "agendaFingerprint": "fff67c1fae3bfa1d539270195480e18125a74e40510818e7fc9ceedccc8829ea",
-      "documentCount": 9,
-      "readableDocuments": 9,
+      "agendaFingerprint": "ecf695b0c11602c1a13c6e6d4a4f95b66e7166e23b2e85bb370789ec312e3c10",
+      "documentCount": 10,
+      "readableDocuments": 10,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2247,9 +2528,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/0d68bf00-539b-4748-b0a2-7517b363f288",
       "status": "pending",
-      "agendaFingerprint": "a057f0c01afbf5f989970c1364c044ba89343db1c2f3a7c04abba6f3ce171010",
-      "documentCount": 3,
-      "readableDocuments": 3,
+      "agendaFingerprint": "268e69fc051c0294d3df4a9fe69ddcc7a029214788bc54889120b9dc2e98fdde",
+      "documentCount": 4,
+      "readableDocuments": 4,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2261,9 +2542,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/c75db62a-9cda-4345-8b23-c3ddeb420fc4",
       "status": "pending",
-      "agendaFingerprint": "a8dad23d8ea0c83511fe42204b9b9ae253f58deb67c7252f12c422fac47fd7c9",
-      "documentCount": 3,
-      "readableDocuments": 3,
+      "agendaFingerprint": "59a9752b65608715581c0013b9df63094e51a450b4b40fe2457677c264f6dec9",
+      "documentCount": 4,
+      "readableDocuments": 4,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2275,9 +2556,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/6369dfd7-8bfe-474f-b733-06b905cc42ef",
       "status": "pending",
-      "agendaFingerprint": "6906e994e34328879b38d6c335f5c7d2e972c6399afdc490b488d9b209efd605",
-      "documentCount": 4,
-      "readableDocuments": 4,
+      "agendaFingerprint": "d9ef85f9187bae7fbf57f4ce239c52d56b4c2a7be039af983fb610004d6927c6",
+      "documentCount": 5,
+      "readableDocuments": 5,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2289,9 +2570,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/c3285eda-cc1d-449d-a6e2-5cabe4c62b13",
       "status": "pending",
-      "agendaFingerprint": "3947d9b691c0873a181c4c3bcd253f99820eb311b00aea32c6be14f3583b9e3b",
-      "documentCount": 3,
-      "readableDocuments": 3,
+      "agendaFingerprint": "19f63189ea36d91a3f09993c867bcf5fc2849eb33b31536b1ef2771f8ce888fc",
+      "documentCount": 4,
+      "readableDocuments": 4,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2303,9 +2584,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/f0dcdde2-2ce5-4bdf-9c48-befcf6508432",
       "status": "pending",
-      "agendaFingerprint": "fcb47e8475b98ef852bafa3cfb539ebb1610548b024300e5f49c7c31439eea35",
-      "documentCount": 5,
-      "readableDocuments": 5,
+      "agendaFingerprint": "eb6a71fa4c9b2d0d46e634870ada5a8a574cb9dbb5fa67e318a3fb5c6831cdbf",
+      "documentCount": 6,
+      "readableDocuments": 6,
       "unreadUrls": [],
       "reasons": []
     },
@@ -2317,9 +2598,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/d6cbd535-fb19-4b55-b107-4cfb014b4e22",
       "status": "pending",
-      "agendaFingerprint": "541e0aff2e680fac31373855861fee2f82ac9e9efe7b0b6f953e3e9e00b293b9",
-      "documentCount": 3,
-      "readableDocuments": 2,
+      "agendaFingerprint": "1dcab23fbd3087fbd48668602e99e07635c348b9d2661d66dd8e1526fe8453f3",
+      "documentCount": 4,
+      "readableDocuments": 3,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/structuralizer/data/nodes/f251d943-cd11-4a86-b68d-43e75fd23bd6/preview.docx"
       ],
@@ -2335,9 +2616,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/4318d68d-e0dc-4fc6-bbef-ca6579e1c0e0",
       "url": "https://tapportals.mk.gov.lv/legal_acts/628e4d7a-15c0-4189-b801-b181ccbcd1a5",
       "status": "blocked",
-      "agendaFingerprint": "8b8b438dde7acde08821839a12acacd32a810a8b345a70f99828c8eeb57c06f0",
-      "documentCount": 2,
-      "readableDocuments": 2,
+      "agendaFingerprint": "d0be439417e6827492497b2c6ed763dacee31c38be5e8edb4bc69e6b29f5d96a",
+      "documentCount": 3,
+      "readableDocuments": 3,
       "unreadUrls": [],
       "reasons": [
         "Darba kārtībā nav atrastas publiskas dokumentu saites; vērtējums nav nosakāms."
@@ -3634,11 +3915,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/192fb17f-f9f8-4c7e-b177-eea8a237892b",
       "url": "https://tapportals.mk.gov.lv/legal_acts/1e863ca7-9b8f-4e1a-9716-ae0d96c397fb",
       "status": "pending",
-      "agendaFingerprint": "6a82946eb773a025e351c6918bc726aee06d59a27b5ff2e193f5fcf350455c5a",
-      "documentCount": 17,
-      "readableDocuments": 17,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "048310f6cab90410fb56449321b7600aa3401e6109b7a6c21c422c460994fd43",
+      "documentCount": 18,
+      "readableDocuments": 15,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/c8f92d79-5595-4f88-a751-440784bcc128/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/dc23415c-6cb7-4db2-b049-e8893d99be7f/preview.docx",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/ead8b090-a9b7-4df4-8d7e-17fb31eb2930/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/192fb17f-f9f8-4c7e-b177-eea8a237892b#26-TA-2801",
@@ -6037,9 +6324,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/192fb17f-f9f8-4c7e-b177-eea8a237892b",
       "url": "https://tapportals.mk.gov.lv/legal_acts/da4f4e35-1a9c-4945-8044-e4a9b5e19d41",
       "status": "pending",
-      "agendaFingerprint": "0077e05d820888a2761a72b1043c201c0867be88cd4bd445e25596a4c5b51880",
-      "documentCount": 50,
-      "readableDocuments": 45,
+      "agendaFingerprint": "6a16307e38db36582324df8b60753b56217f4429241065524c886b8f455b6963",
+      "documentCount": 51,
+      "readableDocuments": 46,
       "unreadUrls": [
         "https://tapportals.mk.gov.lv/attachments/legal_acts/document_versions/4ade9a4e-805c-4f71-95c4-009dc75b2a75/download",
         "https://tapportals.mk.gov.lv/attachments/legal_acts/document_versions/614c97d4-9c5a-4db1-b9a4-9a38b79254e4/download",
@@ -6382,9 +6669,9 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/192fb17f-f9f8-4c7e-b177-eea8a237892b",
       "url": "https://tapportals.mk.gov.lv/legal_acts/628e4d7a-15c0-4189-b801-b181ccbcd1a5",
       "status": "blocked",
-      "agendaFingerprint": "67134badb1c755cb4fc1eb2af326a409109b9613c49a5c64a3dfa5aca330934d",
-      "documentCount": 2,
-      "readableDocuments": 2,
+      "agendaFingerprint": "fa1f1b489a4904c973be23f0e8595c02aaed07a77a4f35dbb5f5c10d1eb6b4c0",
+      "documentCount": 3,
+      "readableDocuments": 3,
       "unreadUrls": [],
       "reasons": [
         "Darba kārtībā nav atrastas publiskas dokumentu saites; vērtējums nav nosakāms."
@@ -6832,11 +7119,17 @@
       "meeting": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/533c7812-9743-4e9a-bd9d-5314204054fa",
       "url": "https://tapportals.mk.gov.lv/legal_acts/056b0b9f-038c-4bcd-ab99-a3e48e7b7f4d",
       "status": "pending",
-      "agendaFingerprint": "dc27f0a0ed09da47be135c8a48833c29d8c631b9e8fddaefab9b604ce5aef1bd",
-      "documentCount": 57,
-      "readableDocuments": 57,
-      "unreadUrls": [],
-      "reasons": []
+      "agendaFingerprint": "8e5551abd0aacd846b2b089004e38adff510879a0cf9a2591f80b9845c32e4ad",
+      "documentCount": 58,
+      "readableDocuments": 55,
+      "unreadUrls": [
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/0ddf3b23-cab7-4aa5-acbf-23b0bf6adcd4/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/4e7be1f1-99f7-4273-bb11-9008aef62e9f/download",
+        "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e8858bad-3465-40b8-8cf1-93f1269ed4bc/preview.docx"
+      ],
+      "reasons": [
+        "3 saites nav sekmīgi nolasītas; tehniska kļūme nepierāda nepubliskumu."
+      ]
     },
     {
       "key": "https://tapportals.mk.gov.lv/meetings/cabinet_ministers/533c7812-9743-4e9a-bd9d-5314204054fa#26-TA-2462",

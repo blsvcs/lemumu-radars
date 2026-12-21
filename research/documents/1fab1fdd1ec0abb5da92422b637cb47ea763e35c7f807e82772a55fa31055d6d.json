@@ -1,16 +1,28 @@
 {
   "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/82af840d-546a-41b9-9aff-e9fb5375991f/preview",
   "title": "Saeimas lēmumprojekts",
-  "checked": "2026-12-21T15:14:01.571735+00:00",
+  "checked": "2026-12-21T22:41:34.478706+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs 26-TA-2984 Par Jāņa Rozes iecelšanu par Korupcijas novēršanas un apkarošanas biroja priekšnieku Latvijas Republikas Saeima nolemj: Iecelt Jāni Rozi par Korupcijas novēršanas un apkarošanas biroja priekšnieku. Ministrs V. Uzvārds",
-  "hash": "cbaa81c637e5fb14bd2f537c18ddc74e48510561fe32ad849712fcc30cba0360",
-  "history": [],
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs 26-TA-2984 Par Jāņa Rozes iecelšanu par Korupcijas novēršanas un apkarošanas biroja priekšnieku Latvijas Republikas Saeima nolemj: Iecelt Jāni Rozi par Korupcijas novēršanas un apkarošanas biroja priekšnieku. Ministru prezidents, klimata un enerģētikas ministrs A. Kulbergs",
+  "hash": "eb25b4726c45514a1257f9cb076a864f5f934dd6cbad4f0640c25dcd553d171f",
+  "history": [
+    {
+      "at": "2026-12-21T22:41:34.478706+00:00",
+      "previousHash": "cbaa81c637e5fb14bd2f537c18ddc74e48510561fe32ad849712fcc30cba0360",
+      "hash": "eb25b4726c45514a1257f9cb076a864f5f934dd6cbad4f0640c25dcd553d171f"
+    }
+  ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/82af840d-546a-41b9-9aff-e9fb5375991f/preview.docx",
       "title": "Saistītais dokuments"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs 26-TA-2984 Par Jāņa Rozes iecelšanu par Korupcijas novēršanas un apkarošanas biroja priekšnieku Latvijas Republikas Saeima nolemj: Iecelt Jāni Rozi par Korupcijas novēršanas un apkarošanas biroja priekšnieku. Ministrs V. Uzvārds",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs 26-TA-2984 Par Jāņa Rozes iecelšanu par Korupcijas novēršanas un apkarošanas biroja priekšnieku Latvijas Republikas Saeima nolemj: Iecelt Jāni Rozi par Korupcijas novēršanas un apkarošanas biroja priekšnieku. Ministru prezidents, klimata un enerģētikas ministrs A. Kulbergs"
+  ]
 }
