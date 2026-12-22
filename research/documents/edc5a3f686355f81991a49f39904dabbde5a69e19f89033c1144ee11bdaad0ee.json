@@ -1,15 +1,20 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/4d1149cc-4c2b-4802-ac1b-5e1c09402bd9",
   "title": "26-TA-3127 TAP ieraksts",
-  "checked": "2026-12-22T11:39:07.358972+00:00",
+  "checked": "2026-12-22T19:23:51.170549+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts Anotācija (ex-ante) Rīkojuma projekts Izziņa Saskaņojumi FM - 17.12.2026. TM - 16.12.2026. LM - 17.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 14.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "cdb197b1966a093f0bc9b2e253f8c447633be89602f696706328a51caef629b3",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 17.12.2026. TM - 16.12.2026. LM - 17.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 14.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "cfdbabd600449e925e837836d9c27a4106a9c318636c9131b73c77d8fbca1904",
   "history": [
     {
       "at": "2026-12-22T11:39:07.358972+00:00",
       "previousHash": "86249f3f9a7370ef0fd44640239a0227e6bdab74441f96370b22e7cb4d4bd5e7",
       "hash": "cdb197b1966a093f0bc9b2e253f8c447633be89602f696706328a51caef629b3"
+    },
+    {
+      "at": "2026-12-22T19:23:51.170549+00:00",
+      "previousHash": "cdb197b1966a093f0bc9b2e253f8c447633be89602f696706328a51caef629b3",
+      "hash": "cfdbabd600449e925e837836d9c27a4106a9c318636c9131b73c77d8fbca1904"
     }
   ],
   "links": [
@@ -19,11 +24,11 @@
     },
     {
       "url": "https://tapportals.mk.gov.lv/annotation/fc8cc0f7-09e8-4d9a-a359-2f484f89c4e7",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/5cbaa368-d05e-4bc7-a085-a074303a172b/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/e2b7ffee-e830-4e23-a805-aec9870ee942/download",
@@ -46,7 +51,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma ",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts Anotācija (ex-ante) Rīkojuma projekts Izziņa Saskaņojumi FM - 17.12.2026. TM - 16.12.2026. LM - 17.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 14.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts Anotācija (ex-ante) Rīkojuma projekts Izziņa Saskaņojumi FM - 17.12.2026. TM - 16.12.2026. LM - 17.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 14.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3127 Tiesību akta nosaukums Par Valsts administrācijas skolas likvidāciju Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Valsts kanceleja Politikas jomas Publiskās pārvaldes politika Pieejamības statuss Vispārpieejams Sagatavotājs Kristīne Stone (VK) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 17.12.2026. TM - 16.12.2026. LM - 17.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 14.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
   ]
 }

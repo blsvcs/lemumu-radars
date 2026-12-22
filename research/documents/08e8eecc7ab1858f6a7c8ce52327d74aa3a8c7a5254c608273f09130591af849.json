@@ -1,29 +1,34 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/6783638e-ce42-4a0e-a1a9-00918f23f9b2",
   "title": "26-TA-2687 TAP ieraksts",
-  "checked": "2026-12-22T11:37:44.130292+00:00",
+  "checked": "2026-12-22T19:22:25.331782+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 23.11.2026. 25.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "d3d69e36260504ef5940d20de326d4f52b959588b9c1c772f0ccaafee4b692da",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 23.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 23.11.2026. 25.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "4ce197fde72660e2bc15dd65d3e82cb89cb372ed00e0975ad56ed9c146f57fa2",
   "history": [
     {
       "at": "2026-12-22T11:37:44.130292+00:00",
       "previousHash": "95c5fb52889e46b7e63d46b37f74aff922c676ca771a70373628af35b179bc68",
       "hash": "d3d69e36260504ef5940d20de326d4f52b959588b9c1c772f0ccaafee4b692da"
+    },
+    {
+      "at": "2026-12-22T19:22:25.331782+00:00",
+      "previousHash": "d3d69e36260504ef5940d20de326d4f52b959588b9c1c772f0ccaafee4b692da",
+      "hash": "4ce197fde72660e2bc15dd65d3e82cb89cb372ed00e0975ad56ed9c146f57fa2"
     }
   ],
   "links": [
     {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/02426c81-cdf2-484e-bebc-2fe0ffb63f60/preview",
+      "title": "Rīkojums"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/annotation/f0b15df7-3c92-4468-a9a6-ddc306be41b3",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/87191211-5f5a-4367-8f47-75bbddf053d7/preview",
       "title": "MK sēdes protokollēmuma projekts"
-    },
-    {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/02426c81-cdf2-484e-bebc-2fe0ffb63f60/preview",
-      "title": "Rīkojuma projekts"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/37687462-40d9-4945-bce6-6dd1edb45c8e/download",
@@ -42,7 +47,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Anotācija (ex-",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 23.11.2026. 25.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 23.11.2026. 25.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2687 Tiesību akta nosaukums Par finansējuma piešķiršanu Ādažu novada pašvaldībai Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 23.11.2026. FM - 01.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 17.11.2026. 23.11.2026. 25.11.2026. 02.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
   ]
 }

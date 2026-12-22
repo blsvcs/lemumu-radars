@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/aecd42ad-20e9-42e2-903e-21bc30c6b56d",
   "title": "26-TA-2879 TAP ieraksts",
-  "checked": "2026-12-22T11:38:14.043552+00:00",
+  "checked": "2026-12-22T19:22:56.471494+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi VK - 30.11.2026. FM - 30.11.2026. FM - 14.12.2026. VK - 15.12.2026. TM - 02.12.2026. TM - 16.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.11.2026. 01.12.2026. 10.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "40100a4cc0734bdfa4ca0daafdfb65381c92fc0e7fcfd024b37359db724b3517",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi VK - 30.11.2026. FM - 30.11.2026. FM - 14.12.2026. VK - 15.12.2026. TM - 02.12.2026. TM - 16.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.11.2026. 01.12.2026. 10.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "10330e9e6b122f72a2a171b5a46dd8fa643b351bafb9cec96baceaa204dfa7d0",
   "history": [
     {
       "at": "2026-12-17T19:48:25.101923+00:00",
@@ -15,20 +15,25 @@
       "at": "2026-12-22T11:38:14.043552+00:00",
       "previousHash": "98207817f1acc6b2f59e5480c445852a4b70240a153e6cd5b828d4f5b2d84832",
       "hash": "40100a4cc0734bdfa4ca0daafdfb65381c92fc0e7fcfd024b37359db724b3517"
+    },
+    {
+      "at": "2026-12-22T19:22:56.471494+00:00",
+      "previousHash": "40100a4cc0734bdfa4ca0daafdfb65381c92fc0e7fcfd024b37359db724b3517",
+      "hash": "10330e9e6b122f72a2a171b5a46dd8fa643b351bafb9cec96baceaa204dfa7d0"
     }
   ],
   "links": [
-    {
-      "url": "https://tapportals.mk.gov.lv/annotation/1b99be44-0bfe-467f-a83b-b026638ed4f5",
-      "title": "Anotācija (ex-ante)"
-    },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/90359d0c-7dad-4f60-b76a-a2dd0ce5fcb1/preview",
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
+      "url": "https://tapportals.mk.gov.lv/annotation/1b99be44-0bfe-467f-a83b-b026638ed4f5",
+      "title": "Anotācija"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/61bddfbc-832d-4226-84f5-412fb9537270/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/c9615383-3d5a-4523-8084-3d01104e8f62/download",
@@ -63,7 +68,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti Anotācija (ex-ante",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi VK - 30.11.2026. FM - 30.11.2026. FM - 14.12.2026. VK - 15.12.2026. TM - 02.12.2026. TM - 16.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.11.2026. 01.12.2026. 10.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru "
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi VK - 30.11.2026. FM - 30.11.2026. FM - 14.12.2026. VK - 15.12.2026. TM - 02.12.2026. TM - 16.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.11.2026. 01.12.2026. 10.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru ",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2879 Tiesību akta nosaukums Par Kultūras ministrijas kapitālsabiedrību personāla izmaksām Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Kultūras ministrija Politikas jomas Kultūras politika Pieejamības statuss Vispārpieejams Sagatavotājs Arta Alberta (KM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi VK - 30.11.2026. FM - 30.11.2026. FM - 14.12.2026. VK - 15.12.2026. TM - 02.12.2026. TM - 16.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 16.11.2026. 01.12.2026. 10.12.2026. 17.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
   ]
 }

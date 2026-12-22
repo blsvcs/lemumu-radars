@@ -1,21 +1,26 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/d20ac075-1c72-4c5b-a3c9-4cdc48e41f6a",
   "title": "26-TA-2422 TAP ieraksts",
-  "checked": "2026-12-22T11:38:50.760058+00:00",
+  "checked": "2026-12-22T19:23:34.435379+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Saulīte (VARAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.10.2026. FM - 17.12.2026. ZM - 22.10.2026. TM - 13.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 13.10.2026. 27.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "2d84de6dd06becb1422a8eb8577c7499e182bb116b31f635f3d05fcb5e6e0cff",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Saulīte (VARAM) Dokumenti Anotācija MK sēdes protokollēmuma projekts Rīkojums Izziņa Saskaņojumi FM - 23.10.2026. FM - 17.12.2026. ZM - 22.10.2026. TM - 13.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 13.10.2026. 27.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "a73bb416a8b0a3c4ca2ff699dd6e014853af876c1a35097bdaefac2863f93228",
   "history": [
     {
       "at": "2026-12-22T11:38:50.760058+00:00",
       "previousHash": "1388c902b0803b04600caf403b12be0ee81360f083679a3761fc5d2e4d284071",
       "hash": "2d84de6dd06becb1422a8eb8577c7499e182bb116b31f635f3d05fcb5e6e0cff"
+    },
+    {
+      "at": "2026-12-22T19:23:34.435379+00:00",
+      "previousHash": "2d84de6dd06becb1422a8eb8577c7499e182bb116b31f635f3d05fcb5e6e0cff",
+      "hash": "a73bb416a8b0a3c4ca2ff699dd6e014853af876c1a35097bdaefac2863f93228"
     }
   ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/annotation/9011c69d-dc32-4f77-9c39-2a200b9fdc79",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1b180085-17cd-4480-965e-c8e85d85a37f/preview",
@@ -23,7 +28,7 @@
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/b849f744-842e-45c3-bfa3-95ad9ec2f0b8/preview",
-      "title": "Rīkojuma projekts"
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/136692e7-390f-4524-92b1-02f08329c408/download",
@@ -50,7 +55,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Saulīte (VARAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.10.2026. FM - 17.12.2026. ZM - 22.10.2026. TM - 13.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 13.10.2026. 27.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12."
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Saulīte (VARAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 23.10.2026. FM - 17.12.2026. ZM - 22.10.2026. TM - 13.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 13.10.2026. 27.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2422 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Viedās administrācijas un reģionālās attīstības ministrija Politikas jomas Dabas aizsardzība Pieejamības statuss Vispārpieejams Sagatavotājs Diāna Saulīte (VARAM) Dokumenti Anotācija MK sēdes protokollēmuma projekts Rīkojums Izziņa Saskaņojumi FM - 23.10.2026. FM - 17.12.2026. ZM - 22.10.2026. TM - 13.10.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 13.10.2026. 27.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
   ]
 }

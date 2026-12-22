@@ -1,29 +1,34 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/02d23bb7-3558-45b8-93b9-1abd8c97729e",
   "title": "26-TA-2761 TAP ieraksts",
-  "checked": "2026-12-22T11:37:56.442826+00:00",
+  "checked": "2026-12-22T19:22:38.688650+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 19.11.2026. TM - 19.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.11.2026. 19.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "618163e1aa40e4a70212941e0313d0c56f3007600972d4a32507b9e71281ced8",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 19.11.2026. TM - 19.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.11.2026. 19.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "c3cbb86b6aa2da8effa448c11d2e93e661e4a21e11844b6171d55ef2848b6a1b",
   "history": [
     {
       "at": "2026-12-22T11:37:56.442826+00:00",
       "previousHash": "229cf37109b15f88f117daf9de79751dd9457be75603c547c93aa0452f77a6dc",
       "hash": "618163e1aa40e4a70212941e0313d0c56f3007600972d4a32507b9e71281ced8"
+    },
+    {
+      "at": "2026-12-22T19:22:38.688650+00:00",
+      "previousHash": "618163e1aa40e4a70212941e0313d0c56f3007600972d4a32507b9e71281ced8",
+      "hash": "c3cbb86b6aa2da8effa448c11d2e93e661e4a21e11844b6171d55ef2848b6a1b"
     }
   ],
   "links": [
     {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1dc23668-6e44-4a06-8210-7c96ad55b52d/preview",
+      "title": "Rīkojums"
+    },
+    {
       "url": "https://tapportals.mk.gov.lv/annotation/15154e7c-4c92-4f4a-9862-233dcfc27c2f",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/8b1073de-f349-4966-93b3-d665b8c5357d/preview",
       "title": "MK sēdes protokollēmuma projekts"
-    },
-    {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1dc23668-6e44-4a06-8210-7c96ad55b52d/preview",
-      "title": "Rīkojuma projekts"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/ad0275cb-7a89-4abd-a386-360d8063c1b2/download",
@@ -42,7 +47,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnber",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 19.11.2026. TM - 19.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.11.2026. 19.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti Anotācija (ex-ante) MK sēdes protokollēmuma projekts Rīkojuma projekts Izziņa Saskaņojumi FM - 19.11.2026. TM - 19.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.11.2026. 19.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2761 Tiesību akta nosaukums Par nekustamo īpašumu Zaļesjes pagastā, Ludzas novadā, daļu pirkšanu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Autosatiksmes politika; Transporta politika Pieejamības statuss Vispārpieejams Sagatavotājs Ilze Grīnberga (SAM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Izziņa Saskaņojumi FM - 19.11.2026. TM - 19.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.11.2026. 19.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts"
   ]
 }

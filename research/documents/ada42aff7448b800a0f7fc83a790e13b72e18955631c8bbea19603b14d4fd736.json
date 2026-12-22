@@ -1,21 +1,26 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/646cb2ab-57bc-4476-88d2-048062cfcd49",
   "title": "24-TA-509 TAP ieraksts",
-  "checked": "2026-12-22T11:37:48.550856+00:00",
+  "checked": "2026-12-22T19:22:29.975277+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs Jānis Kursītis (VP) Dokumenti Noteikumu (grozījumu) projekts MK sēdes protokollēmuma projekts Anotācija (ex-ante) Saskaņojumi FM - 26.11.2026. LTAB - 24.10.2024. SAM - 25.10.2024. TM - 24.10.2024. Saskaņošana Pieprasīts Sniegšanas termiņš 11.10.2024. 25.10.2024. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 17.09.2024. - 01.10.2024. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "0689d4149927df4e1db288f032cd57c053be8904182d5a62784fce9fcaed6802",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs Jānis Kursītis (VP) Dokumenti Noteikumi MK sēdes protokollēmuma projekts Anotācija Saskaņojumi FM - 26.11.2026. LTAB - 24.10.2024. SAM - 25.10.2024. TM - 24.10.2024. Saskaņošana Pieprasīts Sniegšanas termiņš 11.10.2024. 25.10.2024. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 17.09.2024. - 01.10.2024. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "eaf25d84c3c332788c2a8a748ed517a0e381bf0be7651b7ccf88b66427d2d0ad",
   "history": [
     {
       "at": "2026-12-22T11:37:48.550856+00:00",
       "previousHash": "736515b2718128689bd4ef2d5d180672c66292a3a2708dc3db0dcd763377a99e",
       "hash": "0689d4149927df4e1db288f032cd57c053be8904182d5a62784fce9fcaed6802"
+    },
+    {
+      "at": "2026-12-22T19:22:29.975277+00:00",
+      "previousHash": "0689d4149927df4e1db288f032cd57c053be8904182d5a62784fce9fcaed6802",
+      "hash": "eaf25d84c3c332788c2a8a748ed517a0e381bf0be7651b7ccf88b66427d2d0ad"
     }
   ],
   "links": [
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1483e1f2-63c6-4663-b03e-0e07bc67adc8/preview",
-      "title": "Noteikumu (grozījumu) projekts"
+      "title": "Noteikumi"
     },
     {
       "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/e0b79126-36c4-4cde-9bbf-d904ac8123c1/preview",
@@ -23,7 +28,7 @@
     },
     {
       "url": "https://tapportals.mk.gov.lv/annotation/428e1792-8dac-4af2-b7b0-2480123ed5af",
-      "title": "Anotācija (ex-ante)"
+      "title": "Anotācija"
     },
     {
       "url": "https://tapportals.mk.gov.lv/reviews/resolutions/ca3e90c5-c0d1-4855-a00e-100c754481b3",
@@ -50,7 +55,7 @@
     "--- Iepriekšējā versija\n",
     "+++ Jaunā versija\n",
     "@@ -1 +1 @@\n",
-    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sniegt atzinumu Kā juridiska persona Kā pilnvarota persona Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Atzinumu sniegšanas termiņš ir beidzies! Ja sniegsiet atzinumu pēc noteiktā termiņa, tad atbildīgā ministrija ir tiesīga virzīt projektu neapstrādājot šo atzinumu iebildumus un priekšlikumus! Lai iesniegtu iebildumus / priekšlikumus ir jāpieslēdzas kā juridiskas personas pārstāvim! Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs",
-    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs Jānis Kursītis (VP) Dokumenti Noteikumu (grozījumu) projekts MK sēdes protokollēmuma projekts Anotācija (ex-ante) Saskaņojumi FM - 26.11.2026. LTAB - 24.10.2024. SAM - 25.10.2024. TM - 24.10.2024. Saskaņošana Pieprasīts Sniegšanas termiņš 11.10.2024. 25.10.2024. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 17.09.2"
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Sekot tiesību aktam Kā privātpersona Kā juridiska persona Kā pilnvarota persona Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs Jānis Kursītis (VP) Dokumenti Noteikumu (grozījumu) projekts MK sēdes protokollēmuma projekts Anotācija (ex-ante) Saskaņojumi FM - 26.11.2026. LTAB - 24.10.2024. SAM - 25.10.2024. TM - 24.10.2024. Saskaņošana Pieprasīts Sniegšanas termiņš 11.10.2024. 25.10.2024. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 17.09.2",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 24-TA-509 Tiesību akta nosaukums Grozījums Ministru kabineta 2015. gada 2. jūnija noteikumos Nr. 279 \"Ceļu satiksmes noteikumi\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Iekšlietu ministrija Politikas jomas Sabiedriskā kārtība un drošība Pieejamības statuss Vispārpieejams Sagatavotājs Jānis Kursītis (VP) Dokumenti Noteikumi MK sēdes protokollēmuma projekts Anotācija Saskaņojumi FM - 26.11.2026. LTAB - 24.10.2024. SAM - 25.10.2024. TM - 24.10.2024. Saskaņošana Pieprasīts Sniegšanas termiņš 11.10.2024. 25.10.2024. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 17.09.2024. - 01.10.2024. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12"
   ]
 }
