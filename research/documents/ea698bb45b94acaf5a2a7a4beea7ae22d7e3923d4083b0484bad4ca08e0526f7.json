@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/e340f3dc-af25-4f4e-b20a-6103be972e2f",
   "title": "26-TA-2401 TAP ieraksts",
-  "checked": "2026-12-23T00:32:50.809704+00:00",
+  "checked": "2026-12-23T07:17:45.073457+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2401 Tiesību akta nosaukums Grozījumi Ministru kabineta 2011. gada 24. maija noteikumos Nr. 411 \"Autopārvadājumu kontroles organizēšanas un īstenošanas kārtība\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Sintija Ziedone (SAM) Dokumenti MK sēdes protokollēmuma projekts Noteikumi (konsolidētā versija) Anotācija Noteikumi Saskaņojumi FM - 11.11.2026. TM - 06.11.2026. VARAM - 13.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 29.10.2026. 12.11.2026. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 29.09.2026. - 13.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "1b6616dcb9db4840f2278e7cd7f0f1c338c65a1b89977d95c3a6ecfa4440c6af",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2401 Tiesību akta nosaukums Grozījumi Ministru kabineta 2011. gada 24. maija noteikumos Nr. 411 \"Autopārvadājumu kontroles organizēšanas un īstenošanas kārtība\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Sintija Ziedone (SAM) Publikācijas datums vestnesis.lv 23.12.2026. Publikācijas nr. vestnesis.lv 2026/247.12 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/247.12 Dokumenti MK sēdes protokollēmuma projekts Noteikumi (konsolidētā versija) Anotācija Noteikumi Saskaņojumi FM - 11.11.2026. TM - 06.11.2026. VARAM - 13.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 29.10.2026. 12.11.2026. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 29.09.2026. - 13.10.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "4dc2904eb280e9c233d7f47fd16ae62c9d58d8854abfbba88102ecb9cdc8c503",
   "history": [
     {
       "at": "2026-12-22T11:37:52.178909+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-22T19:22:34.011886+00:00",
       "previousHash": "2e3fd4a074d5f1d11cb4f7a245e22c379dea33389332e72a7a130190fb24e34b",
       "hash": "1b6616dcb9db4840f2278e7cd7f0f1c338c65a1b89977d95c3a6ecfa4440c6af"
+    },
+    {
+      "at": "2026-12-23T07:17:45.073457+00:00",
+      "previousHash": "1b6616dcb9db4840f2278e7cd7f0f1c338c65a1b89977d95c3a6ecfa4440c6af",
+      "hash": "4dc2904eb280e9c233d7f47fd16ae62c9d58d8854abfbba88102ecb9cdc8c503"
     }
   ],
   "links": [
@@ -51,5 +56,11 @@
       "title": "Publiskā apspriešana"
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2401 Tiesību akta nosaukums Grozījumi Ministru kabineta 2011. gada 24. maija noteikumos Nr. 411 \"Autopārvadājumu kontroles organizēšanas un īstenošanas kārtība\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Sintija Ziedone (SAM) Dokumenti MK sēdes protokollēmuma projekts Noteikumi (konsolidētā versija) Anotācija Noteikumi Saskaņojumi FM - 11.11.2026. TM - 06.11.2026. VARAM - 13.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 29.10.2026. 12.11.2026. Sabiedrības līdzdalības Līdzdalības veids Termiņš Publiskā apspriešana 29.09.2026. - 13.10.2026. Sēdes/Sanāksmes Datums Nosaukums Stat",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2401 Tiesību akta nosaukums Grozījumi Ministru kabineta 2011. gada 24. maija noteikumos Nr. 411 \"Autopārvadājumu kontroles organizēšanas un īstenošanas kārtība\" Tiesību akta veids Noteikumu projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Sintija Ziedone (SAM) Publikācijas datums vestnesis.lv 23.12.2026. Publikācijas nr. vestnesis.lv 2026/247.12 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/247.12 Dokumenti MK sēdes protokollēmuma projekts Noteikumi (konsolidētā versija) Anotācija Noteikumi Saskaņojumi FM - 11.11.2026. TM - 06.11.2026. VARAM - 13.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš "
+  ]
 }

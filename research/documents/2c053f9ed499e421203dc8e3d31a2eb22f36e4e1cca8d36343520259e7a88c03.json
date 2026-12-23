@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/7eceb0cc-246c-49ce-a80a-0519229eba70",
   "title": "26-TA-3056 TAP ieraksts",
-  "checked": "2026-12-23T00:33:52.694319+00:00",
+  "checked": "2026-12-23T07:18:50.031841+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3056 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Budžeta un finanšu politika; Veselības politika Pieejamības statuss Vispārpieejams Sagatavotājs Liene Ābola (VM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Izziņa Saskaņojumi Latvijas Ģimenes ārstu asociācija - 14.12.2026. - pēc termiņa FM - 11.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 09.12.2026. 14.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "4727147a39d0b57cb8cdc0b4648bab01870e56ab5ffe11b23fb4283b2818a45d",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3056 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Budžeta un finanšu politika; Veselības politika Pieejamības statuss Vispārpieejams Sagatavotājs Liene Ābola (VM) Publikācijas datums vestnesis.lv 23.12.2026. Publikācijas nr. vestnesis.lv 2026/247.24 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/247.24 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi Latvijas Ģimenes ārstu asociācija - 14.12.2026. - pēc termiņa FM - 11.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 09.12.2026. 14.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "9965bc137faa54147bf5b9717c1a6ef25e80a4d63c468495e5b8cee52a62c5b0",
   "history": [
     {
       "at": "2026-12-22T11:38:52.765273+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-22T19:23:36.043242+00:00",
       "previousHash": "cad2314375d011cd8d9140a644fab6c4fb5f01b87615ad695e37f04e3359e358",
       "hash": "4727147a39d0b57cb8cdc0b4648bab01870e56ab5ffe11b23fb4283b2818a45d"
+    },
+    {
+      "at": "2026-12-23T07:18:50.031841+00:00",
+      "previousHash": "4727147a39d0b57cb8cdc0b4648bab01870e56ab5ffe11b23fb4283b2818a45d",
+      "hash": "9965bc137faa54147bf5b9717c1a6ef25e80a4d63c468495e5b8cee52a62c5b0"
     }
   ],
   "links": [
@@ -23,12 +28,12 @@
       "title": "MK sēdes protokollēmuma projekts"
     },
     {
-      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1a8e0524-d969-4ea7-b931-d72afc5f8041/preview",
-      "title": "Rīkojums"
-    },
-    {
       "url": "https://tapportals.mk.gov.lv/annotation/dbd4f86a-d020-4394-98b1-b96610061f3a",
       "title": "Anotācija"
+    },
+    {
+      "url": "https://tapportals.mk.gov.lv/structuralizer/data/nodes/1a8e0524-d969-4ea7-b931-d72afc5f8041/preview",
+      "title": "Rīkojums"
     },
     {
       "url": "https://tapportals.mk.gov.lv/attachments/legal_acts/additional_documents/8f35cc0b-2624-4611-950d-04cc568630e1/download",
@@ -43,5 +48,11 @@
       "title": "FM - 11.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3056 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Budžeta un finanšu politika; Veselības politika Pieejamības statuss Vispārpieejams Sagatavotājs Liene Ābola (VM) Dokumenti MK sēdes protokollēmuma projekts Rīkojums Anotācija Izziņa Saskaņojumi Latvijas Ģimenes ārstu asociācija - 14.12.2026. - pēc termiņa FM - 11.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 09.12.2026. 14.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-3056 Tiesību akta nosaukums Par finanšu līdzekļu piešķiršanu no valsts budžeta programmas \"Līdzekļi neparedzētiem gadījumiem\" Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Veselības ministrija Politikas jomas Budžeta un finanšu politika; Veselības politika Pieejamības statuss Vispārpieejams Sagatavotājs Liene Ābola (VM) Publikācijas datums vestnesis.lv 23.12.2026. Publikācijas nr. vestnesis.lv 2026/247.24 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/247.24 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi Latvijas Ģimenes ārstu asociācija - 14.12.2026. - pēc termiņa FM - 11.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 09.12.2026. 14.12.2026. "
+  ]
 }
