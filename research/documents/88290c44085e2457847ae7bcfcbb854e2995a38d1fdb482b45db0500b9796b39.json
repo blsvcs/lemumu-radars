@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/bac3a6b0-5779-4b0f-a657-c8eaa4d1b18b",
   "title": "26-TA-2647 TAP ieraksts",
-  "checked": "2026-12-29T01:56:24.189158+00:00",
+  "checked": "2026-12-29T09:35:04.713248+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2647 Tiesību akta nosaukums Par Talsu novada pašvaldībai piederošā nekustamā īpašuma \"Sniedzes A\" Lubes pagastā, Talsu novadā, pārņemšanu valsts īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Santa Kārkliņa (SAM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Papildu dokumenti (Pašvaldības lēmums) Izziņa Saskaņojumi FM - 10.11.2026. LPS - 10.11.2026. VARAM - 05.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.10.2026. 10.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "53f0e5439c0bfe400295988d988e65939e92220eeffe5b9e9b12eb8bdc1862f3",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2647 Tiesību akta nosaukums Par Talsu novada pašvaldībai piederošā nekustamā īpašuma \"Sniedzes A\" Lubes pagastā, Talsu novadā, pārņemšanu valsts īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Santa Kārkliņa (SAM) Publikācijas datums vestnesis.lv 29.12.2026. Publikācijas nr. vestnesis.lv 2026/249.6 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/249.6 Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Papildu dokumenti (Pašvaldības lēmums) Izziņa Saskaņojumi FM - 10.11.2026. LPS - 10.11.2026. VARAM - 05.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.10.2026. 10.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "b1464e6f2eb40b434157c8427330d1069a8b0c2a23a0c9ea204fec87067d1362",
   "history": [
     {
       "at": "2026-12-22T11:37:54.856310+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-22T19:22:37.290706+00:00",
       "previousHash": "a3208eb60826dd3a23f868539eacc48dc5200e16bc0764937b0f1575b7a91088",
       "hash": "53f0e5439c0bfe400295988d988e65939e92220eeffe5b9e9b12eb8bdc1862f3"
+    },
+    {
+      "at": "2026-12-29T09:35:04.713248+00:00",
+      "previousHash": "53f0e5439c0bfe400295988d988e65939e92220eeffe5b9e9b12eb8bdc1862f3",
+      "hash": "b1464e6f2eb40b434157c8427330d1069a8b0c2a23a0c9ea204fec87067d1362"
     }
   ],
   "links": [
@@ -59,5 +64,11 @@
       "title": "VARAM - 05.11.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2647 Tiesību akta nosaukums Par Talsu novada pašvaldībai piederošā nekustamā īpašuma \"Sniedzes A\" Lubes pagastā, Talsu novadā, pārņemšanu valsts īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Santa Kārkliņa (SAM) Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Papildu dokumenti (Pašvaldības lēmums) Izziņa Saskaņojumi FM - 10.11.2026. LPS - 10.11.2026. VARAM - 05.11.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 27.10.2026. 10.11.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2647 Tiesību akta nosaukums Par Talsu novada pašvaldībai piederošā nekustamā īpašuma \"Sniedzes A\" Lubes pagastā, Talsu novadā, pārņemšanu valsts īpašumā Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Satiksmes ministrija Politikas jomas Transporta un sakaru politika Pieejamības statuss Vispārpieejams Sagatavotājs Santa Kārkliņa (SAM) Publikācijas datums vestnesis.lv 29.12.2026. Publikācijas nr. vestnesis.lv 2026/249.6 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/249.6 Dokumenti Rīkojums Anotācija MK sēdes protokollēmuma projekts Papildu dokumenti (Kadastrs) Papildu dokumenti (Zemesgrāmata) Papildu dokumenti (Pašvaldības lēmums) Izziņa Saskaņojumi FM - 10.11.2026. LPS - 10.11.2026"
+  ]
 }

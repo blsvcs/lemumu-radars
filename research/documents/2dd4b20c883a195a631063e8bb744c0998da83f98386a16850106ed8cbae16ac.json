@@ -1,10 +1,10 @@
 {
   "url": "https://tapportals.mk.gov.lv/legal_acts/70b110f8-0cc9-4356-ad32-c685101a1f94",
   "title": "26-TA-2948 TAP ieraksts",
-  "checked": "2026-12-29T01:56:34.244378+00:00",
+  "checked": "2026-12-29T09:35:14.431316+00:00",
   "status": "read",
-  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2948 Tiesību akta nosaukums Par Ministru kabineta 2026. gada 2. jūlija rīkojuma Nr. 373 \"Par finansējuma piešķiršanu Rēzeknes novada pašvaldības kapitālsabiedrībai – sabiedrībai ar ierobežotu atbildību \"Rēzeknes novada komunālserviss\"\" atzīšanu par spēku zaudējušu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 09.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 09.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
-  "hash": "ae04e55a07bb0c9d11c8181d50f66168204f4d75023c8aa355f6fa992a4758b0",
+  "text": "Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2948 Tiesību akta nosaukums Par Ministru kabineta 2026. gada 2. jūlija rīkojuma Nr. 373 \"Par finansējuma piešķiršanu Rēzeknes novada pašvaldības kapitālsabiedrībai – sabiedrībai ar ierobežotu atbildību \"Rēzeknes novada komunālserviss\"\" atzīšanu par spēku zaudējušu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Publikācijas datums vestnesis.lv 29.12.2026. Publikācijas nr. vestnesis.lv 2026/249.11 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/249.11 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 09.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 09.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026. sēde Pieņemts",
+  "hash": "a1c951a2e4451820eed8d32511e44ccfebf35cdcf52bb990a62dc7f109e06942",
   "history": [
     {
       "at": "2026-12-22T11:38:04.105425+00:00",
@@ -15,6 +15,11 @@
       "at": "2026-12-22T19:22:46.679490+00:00",
       "previousHash": "5606882cf27203a756c41a878e26a79f1e882ff563a46c4793409b4c9276108c",
       "hash": "ae04e55a07bb0c9d11c8181d50f66168204f4d75023c8aa355f6fa992a4758b0"
+    },
+    {
+      "at": "2026-12-29T09:35:14.431316+00:00",
+      "previousHash": "ae04e55a07bb0c9d11c8181d50f66168204f4d75023c8aa355f6fa992a4758b0",
+      "hash": "a1c951a2e4451820eed8d32511e44ccfebf35cdcf52bb990a62dc7f109e06942"
     }
   ],
   "links": [
@@ -39,5 +44,11 @@
       "title": "FM - 09.12.2026."
     }
   ],
-  "changeSummary": []
+  "changeSummary": [
+    "--- Iepriekšējā versija\n",
+    "+++ Jaunā versija\n",
+    "@@ -1 +1 @@\n",
+    "-Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2948 Tiesību akta nosaukums Par Ministru kabineta 2026. gada 2. jūlija rīkojuma Nr. 373 \"Par finansējuma piešķiršanu Rēzeknes novada pašvaldības kapitālsabiedrībai – sabiedrībai ar ierobežotu atbildību \"Rēzeknes novada komunālserviss\"\" atzīšanu par spēku zaudējušu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 09.12.2026. Saskaņošana Pieprasīts Sniegšanas termiņš 04.12.2026. 09.12.2026. Sēdes/Sanāksmes Datums Nosaukums Statuss Protokols 22.12.2026. 12:00 Ministru kabineta 22.12.2026.",
+    "+Tiesību aktu projekti Sēdēs neskatāmie ziņojumi Sabiedrības līdzdalība Sēdes Ministru kabineta sēdes Ministru kabineta komitejas sēdes Valsts sekretāru sanāksmes Ministrijām dotie uzdevumi Deklasificētie dokumenti Pieteikties jaunumiem Atvērtie dati Video palīgs Projekta ID 26-TA-2948 Tiesību akta nosaukums Par Ministru kabineta 2026. gada 2. jūlija rīkojuma Nr. 373 \"Par finansējuma piešķiršanu Rēzeknes novada pašvaldības kapitālsabiedrībai – sabiedrībai ar ierobežotu atbildību \"Rēzeknes novada komunālserviss\"\" atzīšanu par spēku zaudējušu Tiesību akta veids Rīkojuma projekts Atbildīgā ministrija Aizsardzības ministrija Politikas jomas Valsts aizsardzības politika Pieejamības statuss Vispārpieejams Sagatavotājs Ināra Buda (AM) Publikācijas datums vestnesis.lv 29.12.2026. Publikācijas nr. vestnesis.lv 2026/249.11 Publicētais dokuments vestnesis.lv https://vestnesis.lv/op/2026/249.11 Dokumenti MK sēdes protokollēmuma projekts Anotācija Rīkojums Izziņa Saskaņojumi FM - 09.12.2026. Saskaņ"
+  ]
 }
